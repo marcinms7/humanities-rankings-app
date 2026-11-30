@@ -1,0 +1,21 @@
+{
+  "processed": 9,
+  "covered": 0,
+  "provider_errors": 1,
+  "image_deferred": 0,
+  "queued": 30,
+  "cached_waiting": 3,
+  "cached_next_retry": 1791758267.63268,
+  "provider_outage": true,
+  "retry_after": 1791758489.2587478,
+  "reason": "Provider cooldown is active",
+  "outage_type": "unavailable",
+  "http_status": 429,
+  "states": {
+    "unresolved": 948,
+    "provider_wait": 52,
+    "pending": 2604
+  },
+  "next_retry": 1791220581.61466,
+  "elapsed_seconds": 19.57
+}

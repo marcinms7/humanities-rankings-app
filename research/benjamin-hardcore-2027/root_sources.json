@@ -1,0 +1,83 @@
+{
+  "target": "benjamin-hardcore-2027",
+  "cutoff": "2026-11-20",
+  "scope": "public-evidence forecast; no ranking/database import",
+  "status": "Public-evidence forecast completed; access limitations remain",
+  "sources": [
+    {
+      "source_id": "ROOT-001",
+      "url": "https://www.patreon.com/cw/hardcoreliterature",
+      "type": "primary_public_schedule",
+      "access": "full public schedule read",
+      "note": "2026 six paired-month main slots; Greek tragedies, Blake, children's classic, Lispector, four foundational thought works, Proust I-II, Wake and secret Dickens. Shakespeare self-paced completed lecture library."
+    },
+    {
+      "source_id": "ROOT-002",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/hardcore-book-48439779",
+      "type": "primary_public_index",
+      "access": "public contents index",
+      "note": "Used to exclude existing main lecture series from naive forecast; date Mar7 2021 is creation date, contents updated."
+    },
+    {
+      "source_id": "ROOT-003",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/revealing-book-144738393",
+      "date": "2025-11-30",
+      "type": "primary_announcement_metadata",
+      "access": "locked public preview",
+      "note": "2026 schedule reveal date verified; full PDF and members video not accessed."
+    },
+    {
+      "source_id": "ROOT-004",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/revealing-book-117018337",
+      "date": "2024-11-30",
+      "type": "primary_announcement_metadata",
+      "access": "locked public preview",
+      "note": "2025 reveal date; full PDF not accessed."
+    },
+    {
+      "source_id": "ROOT-005",
+      "url": "https://podscan.fm/podcasts/hardcore-literature/episodes/ep-89-book-club-schedule-for-2026",
+      "date": "2026-01-01",
+      "type": "host_speech_transcript_mirror",
+      "access": "partial transcript approx first minutes only",
+      "underlying": "2026 schedule reveal",
+      "note": "McEvoy recaps 2025 taught books and says Lonesome Dove reread personally every few years. Mirror is not independent confirmation of same announcement."
+    },
+    {
+      "source_id": "ROOT-006",
+      "url": "https://app.thestorygraph.com/reading_challenges/68c86f97-39bc-48d3-b022-a0be4e0d1a69",
+      "type": "fan_schedule",
+      "access": "public page",
+      "note": "Fan says Wake removed 2025 for parental leave and added to 2026; calls leave maternity (do not echo as primary fact). Individual books list excludes unnamed Dickens and Shakespeare."
+    },
+    {
+      "source_id": "ROOT-007",
+      "url": "https://app.thestorygraph.com/reading_challenges/9ebe92a8-0cf0-4ce2-81c4-1c692c557799",
+      "type": "fan_schedule",
+      "access": "public page first12 items",
+      "note": "Crosscheck 2026 series expansion; 23 books isn't 23 independent main slots."
+    },
+    {
+      "source_id": "ROOT-008",
+      "url": "https://www.reddit.com/r/literature/comments/1hntsx8/hardcore_literature_club_101/",
+      "type": "reader_discussion",
+      "access": "public thread",
+      "note": "Reader reports earlier Proust project stopped after initial pages; relevant counterweight to mechanically projecting continuation. Comments unverified anecdotes; 2026 fresh programme supersedes earlier status."
+    },
+    {
+      "source_id": "ROOT-009",
+      "url": "https://benjaminmcevoy.com/reading-list/",
+      "type": "primary_preferences_and_curriculum",
+      "access": "full public page",
+      "note": "Evergreen five-year self-study plan influenced by Adler/Bloom/St Johns. Favourites include Shakespeare, Aristotle Ethics, Bible, Montaigne, Chekhov, War and Peace, MobyDick, Dickens/Maupassant. Not annual club schedule; cannot date current intention."
+    },
+    {
+      "source_id": "ROOT-010",
+      "url": "https://pod.wave.co/podcast/hardcore-literature/ep-89-book-club-schedule-for-2026",
+      "type": "ai_summary_with_partial_transcript",
+      "access": "public full notes plus first transcript portion",
+      "underlying": "2026 schedule reveal",
+      "note": "Summary timestamps exceed episode runtime; do not trust unsupported wording or use as independent source. Use only as discovery lead."
+    }
+  ]
+}

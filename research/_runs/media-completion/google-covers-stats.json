@@ -1,1 +1,8 @@
-{"processed": 1, "covered": 0, "provider_errors": 1, "retry_after": 1790636888.44083, "states": {"pending": 2215, "retryable": 4}, "next_retry": 1790632961.5019}
+{
+  "processed": 0,
+  "covered": 0,
+  "provider_errors": 0,
+  "image_deferred": 0,
+  "provider_status": "credential_required",
+  "reason": "GOOGLE_BOOKS_API_KEY is required; no requests were sent."
+}

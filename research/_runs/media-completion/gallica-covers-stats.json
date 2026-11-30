@@ -1,0 +1,21 @@
+{
+  "processed": 1,
+  "covered": 0,
+  "provider_errors": 1,
+  "image_deferred": 0,
+  "queued": 1,
+  "provider_outage": true,
+  "retry_after": 1791750744.579915,
+  "reason": "HTTP 403",
+  "outage_type": "unavailable",
+  "http_status": 403,
+  "cached_waiting": 0,
+  "cached_next_retry": null,
+  "states": {
+    "unresolved": 1012,
+    "pending": 692,
+    "provider_wait": 10
+  },
+  "next_retry": 1791215430.7576299,
+  "elapsed_seconds": 0.16
+}

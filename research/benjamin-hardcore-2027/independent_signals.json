@@ -1,0 +1,145 @@
+{
+  "target": "benjamin-hardcore-2027",
+  "task": "Independent forecast challenge and announcement audit",
+  "as_of": "2026-11-20",
+  "source_count_note": "The list is an evidence file for a forecast, not a completed humanities merit-ranking research target. Shared pages and mirrored announcement audio count once per underlying content.",
+  "sources": [
+    {
+      "id": "ind_sitemap",
+      "url": "https://www.patreon.com/hardcoreliterature/sitemap",
+      "type": "primary public index",
+      "access": "Full public index examined",
+      "updated_through": "2026-11-19",
+      "notes": [
+        "No 2027 reveal listed among current 2026 posts.",
+        "Annual reveals listed Nov30 2025 for 2026, Nov30 2024 for 2025, Nov27 2022 for 2023.",
+        "2026 Finnegans Wake lecture July19; Proust first-two-volume lectures July26, Aug9, Aug23, Sep6; Left Hand of Darkness introduction Nov8 and first lecture Nov15.",
+        "Posts indexed as published titles establish advertised teaching coverage; not evidence the full locked lecture was heard."
+      ]
+    },
+    {
+      "id": "ind_2026_schedule_transcript",
+      "underlying": "2026 annual reveal",
+      "url": "https://pod.wave.co/podcast/hardcore-literature/ep-89-book-club-schedule-for-2026",
+      "primary_origin": "https://www.youtube.com/watch?v=cou9pHJTIaY",
+      "type": "transcript of primary speech via third party",
+      "date": "2026-01-01",
+      "access": "Full public machine transcript examined, separate AI notes not treated as authority",
+      "notes": [
+        "Proust: conditional commitment to finish all seven volumes over the long term; no explicit 2027 promise.",
+        "2026 assignment is first two volumes, totaling about 1000 pages; later volume continuation is a live option.",
+        "Dickens: explicitly ends every year with a festive Dickens novel and calls Dickens long-term special author project.",
+        "Prior Dickens books named: Great Expectations, David Copperfield, A Tale of Two Cities, The Mystery of Edwin Drood, A Christmas Carol; Bleak House current during recording.",
+        "Strong speculative-fiction preference: predicts next great contemporary novel will be speculative and especially science fiction; intends to recommend Asimov, Dick, Wells, Heinlein and Clarke alongside 2026 Le Guin.",
+        "Finnegans Wake returned after paternity-leave deferral, so nominal repeat 2025/2026 is carryover rather than independent repeat selection."
+      ],
+      "short_quote": "we'll get through the entire thing together over the long term",
+      "location": "Public transcript near paragraph starting 'In total, there are seven volumes'"
+    },
+    {
+      "id": "ind_2026_dickens_reveal",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/dickens-seasonal-173847303",
+      "type": "primary public preview of locked post",
+      "date": "2026-11-01",
+      "access": "Public preview only",
+      "notes": [
+        "Confirms reveal of secret seasonal Dickens for winter 2026.",
+        "Exact novel is absent from accessible preview; do not invent title or infer from generic phrase.",
+        "2027 Dickens exact-title prediction must acknowledge unknown 2026 novel might remove candidate."
+      ]
+    },
+    {
+      "id": "ind_2026_proust_intro",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-in-163585223",
+      "type": "primary public preview of locked post",
+      "date": "2026-07-12",
+      "access": "Public preview only",
+      "notes": [
+        "Explicitly starts a journey through the first two Proust volumes.",
+        "Does not announce a subsequent year or Guermantes/Sodom assignment."
+      ]
+    },
+    {
+      "id": "ind_current_contents",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/hardcore-book-48439779",
+      "type": "primary public course index",
+      "date": "2021-03-07",
+      "updated_label": "June 2026, but contains 2026 programme items",
+      "access": "Full index examined",
+      "notes": [
+        "Already taught titles include Brothers Karamazov, Crime Punishment, Idiot, Pride Prejudice, Persuasion, Emma, Orlando, Faust, Divine Comedy Inferno only.",
+        "No matches for The Magic Mountain or To the Lighthouse; absence is suggestive not conclusive proof of never taught.",
+        "Older Proust project is close sentence/episode analysis; includes The Scent of Varnish and Gift of Insight, distinct from 2026 whole-volume lectures.",
+        "Detailed lecture list should be used to penalize speculative repeats of recently fully taught works."
+      ]
+    },
+    {
+      "id": "ind_2026_reveal_preview",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/revealing-book-144738393",
+      "type": "primary preview",
+      "date": "2025-11-30",
+      "access": "Public title/date/preview and attachment name examined",
+      "notes": [
+        "Independent primary confirmation of annual announcement cadence.",
+        "Attachment listed Hardcore Literature Book Club Schedule for 2026.pdf; locked attachment not accessed."
+      ]
+    },
+    {
+      "id": "ind_top10_preview",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/what-are-10-best-173943084",
+      "type": "primary public preview",
+      "date": "2026-10-31",
+      "access": "Public preview only",
+      "notes": [
+        "Personal top-ten discussion exists; actual titles not public in accessible preview.",
+        "Explains distinctions between canon, personal favourites, desert island reads and greatness criteria.",
+        "Cannot use unseen top ten as specific candidate evidence."
+      ]
+    }
+  ],
+  "announcement_search_audit": {
+    "queries": [
+      "\"Hardcore Literature\" \"2027\"",
+      "\"Benjamin McEvoy\" \"2027\"",
+      "\"hardcoreliterature\" \"2027\"",
+      "site:reddit.com \"Hardcore Literature\" \"2027\""
+    ],
+    "result": "No substantive verified public 2027 programme found. Negative search result is not proof no member-only announcement exists.",
+    "false_positives": [
+      "Patreon gift expiry date Jan2027",
+      "Separate Proust Meetup reading schedule mentioning Hardcore Literature as a resource",
+      "Unrelated Close Reads/Adam Walker 2027 schedules"
+    ]
+  },
+  "forecast_implications": [
+    {
+      "claim": "Dickens slot in late2027",
+      "strength": "Strong at author/tradition level",
+      "limitation": "Exact 2026 title unknown publicly, and precise next title cannot be forecast confidently."
+    },
+    {
+      "claim": "Proust continuation, possibly Guermantes Way then Sodom/Gomorrah",
+      "strength": "Moderate, explicit long-term conditional signal",
+      "limitation": "No year promised; do not treat two volumes as two independent events or prescribe months."
+    },
+    {
+      "claim": "Another science-fiction/speculative-fiction slot",
+      "strength": "Moderate structural preference signal",
+      "limitation": "Novel author/title unconstrained; series continuation not promised."
+    },
+    {
+      "claim": "Main-reading programme primarily fresh books rather than complete repetitions",
+      "strength": "Plausible hypothesis pending full annual dataset",
+      "limitation": "Count actual repeats, carryovers and side lectures separately. Proust 2026 changes format; Finnegans Wake is deferred."
+    }
+  ],
+  "model_advice": [
+    "Use category/author probabilities more confidently than exact-title probabilities.",
+    "Describe exact-title numbers as judgmental estimates informed by history, not calibrated empirical model output.",
+    "Do not pretend fit or validation with six small annual programmes; refrain from invented regression coefficients.",
+    "No credible prior annual prediction corpus found, so no accuracy score or genuine out-of-sample forecast calibration available.",
+    "Avoid assigning dates or exact months to conjectured titles; preserve annual slot uncertainty.",
+    "Public source concentration is expected for forecasting one editor's decisions. Independent literary acclaim is weak evidence of his next selection.",
+    "Exclude post-Nov20 2026 evidence from forecast and be alert to stale/modernized indexes."
+  ]
+}

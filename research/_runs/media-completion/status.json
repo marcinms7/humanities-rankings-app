@@ -1,84 +1,824 @@
 {
-  "pid": 60617,
-  "started_at": 1790633145.955455,
-  "status": "running",
-  "batches": 135,
-  "added_this_run": 804,
+  "pid": 34005,
+  "started_at": 1791757337.46953,
+  "status": "paused_until_retry",
+  "batches": 76,
+  "added_this_run": 0,
+  "covers_saved_this_run": 0,
+  "portraits_saved_this_run": 0,
   "providers": {
-    "openlibrary-portraits": {
-      "processed": 15,
-      "covered": 4,
-      "provider_errors": 3,
-      "states": {
-        "complete": 444,
-        "pending": 4520,
-        "retryable": 33,
-        "unresolved": 568
-      },
-      "next_retry": 1790634841.9416819
-    },
-    "wikipedia-covers": {
-      "processed": 11,
+    "catalog-covers": {
+      "processed": 0,
       "covered": 0,
-      "provider_errors": 1,
-      "retry_after": 1790636271.248647,
-      "states": {
-        "pending": 2180,
-        "retryable": 3,
-        "unresolved": 36
-      },
-      "next_retry": 1790633389.59876,
-      "blocked": "Repeated provider outage; rerun after service/quota recovers."
+      "queued": 0,
+      "states": {},
+      "next_retry": null
     },
-    "covers": {
-      "queued": 30,
-      "covered": 3,
-      "processed": 30,
-      "openlibrary_no_safe_cover; internet_archive_no_safe_cover": 23,
-      "openlibrary_error": 3,
-      "openlibrary_ambiguous; internet_archive_no_safe_cover": 1,
-      "provider_errors": 3,
+    "reviewed-covers": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "queued": 0,
       "states": {
-        "complete": 4169,
-        "identity_review": 51,
-        "pending": 629,
-        "retry_exhausted": 239,
-        "retryable": 87,
-        "unresolved": 1603
+        "provider_wait": 1
       },
-      "next_retry": 0.0
+      "next_retry": 1791758258.962181,
+      "cached_waiting": 1,
+      "cached_next_retry": 1791758258.962181,
+      "elapsed_seconds": 0.0
     },
-    "portraits": {
-      "queued": 40,
-      "processed": 20,
-      "portraits": 0,
+    "wolnelektury-covers": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "not_applicable": 1713,
+      "queued": 0,
       "states": {
-        "complete": 358,
-        "identity_review": 48,
-        "pending": 301,
-        "retry_exhausted": 25,
-        "retryable": 13,
-        "unresolved": 138
+        "unresolved": 1
       },
-      "next_retry": 1790705218.055404,
-      "provider_errors": 20,
-      "blocked": "Repeated provider outage; rerun after service/quota recovers."
+      "next_retry": null,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
     },
     "google-covers": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "provider_status": "credential_required",
+      "reason": "GOOGLE_BOOKS_API_KEY is required; no requests were sent."
+    },
+    "wikipedia-covers": {
+      "processed": 8,
+      "covered": 0,
+      "provider_errors": 1,
+      "image_deferred": 0,
+      "queued": 20,
+      "cached_waiting": 2,
+      "cached_next_retry": 1791758267.63268,
+      "provider_outage": true,
+      "retry_after": 1791758474.222446,
+      "reason": "HTTP 429",
+      "outage_type": "unavailable",
+      "http_status": 429,
+      "states": {
+        "unresolved": 392,
+        "pending": 1298,
+        "provider_wait": 24
+      },
+      "next_retry": 1791216613.606143,
+      "elapsed_seconds": 9.03
+    },
+    "covers": {
+      "queued": 1,
+      "covered": 0,
+      "processed": 1,
+      "provider_blocked": 1,
+      "provider_errors": 1,
+      "unstarted": 0,
+      "budget_exhausted": false,
+      "provider_outage": true,
+      "retry_after": 1791757495.0992498,
+      "reason": "HTTP 503",
+      "http_status": 503,
+      "outage_type": "transient",
+      "states": {
+        "unresolved": 1649,
+        "identity_review": 64,
+        "provider_wait": 1
+      },
+      "next_retry": 1791757495.0992498
+    },
+    "publisher-covers": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "not_applicable": 1714,
+      "provider_reason": "No catalog item has an eligible publisher source URL.",
+      "queued": 0,
+      "states": {},
+      "next_retry": null,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "openlibrary-portraits": {
+      "processed": 20,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "queued": 60,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "yielded_for_time_budget": true,
+      "states": {
+        "unresolved": 2429,
+        "provider_wait": 6,
+        "pending": 1169
+      },
+      "next_retry": 1791655202.0406091,
+      "elapsed_seconds": 60.9
+    },
+    "cached-wikidata-portraits": {
       "processed": 1,
       "covered": 0,
       "provider_errors": 1,
-      "retry_after": 1790636888.44083,
+      "image_deferred": 0,
+      "queued": 1,
+      "provider_outage": true,
+      "retry_after": 1791758489.2587478,
+      "reason": "HTTP 429",
+      "outage_type": "unavailable",
+      "http_status": 429,
+      "cached_waiting": 3,
+      "cached_next_retry": 1791758267.63268,
       "states": {
-        "pending": 2215,
-        "retryable": 4
+        "unresolved": 106,
+        "provider_wait": 4
       },
-      "next_retry": 1790632961.5019,
-      "blocked": "Repeated provider outage; rerun after service/quota recovers."
+      "next_retry": 1791758267.63268,
+      "elapsed_seconds": 0.21
+    },
+    "dbpedia-portraits": {
+      "processed": 1,
+      "covered": 0,
+      "provider_errors": 1,
+      "image_deferred": 0,
+      "queued": 20,
+      "provider_outage": true,
+      "retry_after": 1791758267.63268,
+      "reason": "Provider cooldown is active",
+      "outage_type": "unavailable",
+      "http_status": 429,
+      "cached_waiting": 3,
+      "cached_next_retry": 1791758267.63268,
+      "states": {
+        "unresolved": 340,
+        "provider_wait": 44,
+        "pending": 3220
+      },
+      "next_retry": 1791219835.297364,
+      "elapsed_seconds": 0.3
+    },
+    "gnd-portraits": {
+      "processed": 10,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "queued": 10,
+      "cached_waiting": 88,
+      "cached_next_retry": 1791758267.63268,
+      "states": {
+        "unresolved": 1148,
+        "provider_wait": 90,
+        "pending": 2366
+      },
+      "next_retry": 1791216074.492928,
+      "elapsed_seconds": 27.61
+    },
+    "rijksmuseum-portraits": {
+      "processed": 1,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "queued": 1,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "states": {
+        "unresolved": 171,
+        "provider_wait": 31,
+        "pending": 3402
+      },
+      "next_retry": 1791219866.3627892,
+      "elapsed_seconds": 0.14
+    },
+    "linked-wikidata-portraits": {
+      "processed": 9,
+      "covered": 0,
+      "provider_errors": 1,
+      "image_deferred": 0,
+      "queued": 30,
+      "cached_waiting": 3,
+      "cached_next_retry": 1791758267.63268,
+      "provider_outage": true,
+      "retry_after": 1791758489.2587478,
+      "reason": "Provider cooldown is active",
+      "outage_type": "unavailable",
+      "http_status": 429,
+      "states": {
+        "unresolved": 948,
+        "provider_wait": 52,
+        "pending": 2604
+      },
+      "next_retry": 1791220581.61466,
+      "elapsed_seconds": 19.57
+    },
+    "wellcome-portraits": {
+      "processed": 10,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "queued": 10,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "states": {
+        "unresolved": 1501,
+        "provider_wait": 3,
+        "pending": 2100
+      },
+      "next_retry": 1791663757.851705,
+      "elapsed_seconds": 11.51
+    },
+    "nobel-portraits": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "queued": 0,
+      "states": {
+        "unresolved": 3604
+      },
+      "next_retry": null,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "portraits": {
+      "queued": 1,
+      "processed": 1,
+      "portraits": 0,
+      "provider_errors": 1,
+      "image_deferred": 0,
+      "provider_outage": true,
+      "retry_after": 1791758267.63268,
+      "reason": "Provider cooldown is active",
+      "outage_type": "unavailable",
+      "http_status": 429,
+      "states": {
+        "provider_wait": 117,
+        "unresolved": 35,
+        "pending": 3452
+      },
+      "next_retry": 1791213638.042498
     }
   },
-  "updated_at": 1790727475.226939,
-  "missing_covers": 2126,
-  "missing_portraits": 4855,
-  "current_provider": "openlibrary-portraits"
+  "cached_downloads": {
+    "reviewed-covers": {
+      "processed": 1,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 1,
+      "cached_only": true,
+      "queued": 1,
+      "cached_waiting": 1,
+      "cached_next_retry": 1791758258.962181,
+      "states": {
+        "provider_wait": 1
+      },
+      "next_retry": 1791758258.962181,
+      "elapsed_seconds": 0.37
+    },
+    "wolnelektury-covers": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "cached_only": true,
+      "queued": 0,
+      "states": {
+        "pending": 1713,
+        "unresolved": 1
+      },
+      "next_retry": null,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "google-covers": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "cached_only": true,
+      "queued": 0,
+      "states": {
+        "pending": 1714
+      },
+      "next_retry": null,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "wikipedia-covers": {
+      "processed": 2,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 2,
+      "cached_only": true,
+      "queued": 2,
+      "cached_waiting": 2,
+      "cached_next_retry": 1791758267.63268,
+      "states": {
+        "unresolved": 384,
+        "pending": 1307,
+        "provider_wait": 23
+      },
+      "next_retry": 1791216613.606143,
+      "elapsed_seconds": 0.13
+    },
+    "loc-covers": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "cached_only": true,
+      "queued": 0,
+      "states": {
+        "provider_wait": 6,
+        "pending": 1708
+      },
+      "next_retry": 1791220402.628591,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "gallica-covers": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "cached_only": true,
+      "queued": 0,
+      "states": {
+        "unresolved": 1012,
+        "pending": 692,
+        "provider_wait": 10
+      },
+      "next_retry": 1791215430.7576299,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "publisher-covers": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "cached_only": true,
+      "not_applicable": 1714,
+      "provider_reason": "No catalog item has an eligible publisher source URL.",
+      "queued": 0,
+      "states": {},
+      "next_retry": null,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "openlibrary-portraits": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "cached_only": true,
+      "queued": 0,
+      "states": {
+        "unresolved": 2429,
+        "provider_wait": 6,
+        "pending": 1169
+      },
+      "next_retry": 1791655202.0406091,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "cached-wikidata-portraits": {
+      "processed": 3,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 3,
+      "cached_only": true,
+      "queued": 3,
+      "cached_waiting": 3,
+      "cached_next_retry": 1791758267.63268,
+      "states": {
+        "unresolved": 105,
+        "provider_wait": 5
+      },
+      "next_retry": 1791753758.2913542,
+      "elapsed_seconds": 0.01
+    },
+    "dbpedia-portraits": {
+      "processed": 3,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 3,
+      "cached_only": true,
+      "queued": 3,
+      "cached_waiting": 3,
+      "cached_next_retry": 1791758267.63268,
+      "states": {
+        "unresolved": 337,
+        "provider_wait": 40,
+        "pending": 3227
+      },
+      "next_retry": 1791219835.297364,
+      "elapsed_seconds": 0.02
+    },
+    "gnd-portraits": {
+      "processed": 17,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 17,
+      "cached_only": true,
+      "queued": 17,
+      "cached_waiting": 78,
+      "cached_next_retry": 1791758267.63268,
+      "states": {
+        "unresolved": 1038,
+        "provider_wait": 80,
+        "pending": 2486
+      },
+      "next_retry": 1791216074.492928,
+      "elapsed_seconds": 0.04
+    },
+    "rijksmuseum-portraits": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "cached_only": true,
+      "queued": 0,
+      "states": {
+        "unresolved": 170,
+        "provider_wait": 30,
+        "pending": 3404
+      },
+      "next_retry": 1791219866.3627892,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "linked-wikidata-portraits": {
+      "processed": 3,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 3,
+      "cached_only": true,
+      "queued": 3,
+      "cached_waiting": 3,
+      "cached_next_retry": 1791758267.63268,
+      "states": {
+        "unresolved": 910,
+        "provider_wait": 51,
+        "pending": 2643
+      },
+      "next_retry": 1791220581.61466,
+      "elapsed_seconds": 0.02
+    },
+    "wellcome-portraits": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "cached_only": true,
+      "queued": 0,
+      "states": {
+        "unresolved": 1491,
+        "provider_wait": 3,
+        "pending": 2110
+      },
+      "next_retry": 1791663757.851705,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "nobel-portraits": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "cached_only": true,
+      "queued": 0,
+      "states": {
+        "unresolved": 3604
+      },
+      "next_retry": null,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "loc-portraits": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "cached_only": true,
+      "queued": 0,
+      "states": {
+        "pending": 3597,
+        "provider_wait": 7
+      },
+      "next_retry": 1791197889.964455,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    },
+    "gallica-portraits": {
+      "processed": 0,
+      "covered": 0,
+      "provider_errors": 0,
+      "image_deferred": 0,
+      "cached_only": true,
+      "queued": 0,
+      "states": {
+        "unresolved": 826,
+        "provider_wait": 9,
+        "pending": 2769
+      },
+      "next_retry": 1791641987.95783,
+      "cached_waiting": 0,
+      "cached_next_retry": null,
+      "elapsed_seconds": 0.0
+    }
+  },
+  "max_minutes": 2000.0,
+  "wait_for_retries": false,
+  "updated_at": 1791758044.048429,
+  "heartbeat_at": 1791758044.048429,
+  "provider_health": {
+    "loc-portraits": {
+      "status": "cooldown",
+      "consecutive_failures": 12,
+      "retry_at": 1791758752.777303,
+      "updated_at": 1791737152.777303,
+      "outage_type": "unavailable",
+      "http_status": 403,
+      "reason": "HTTP 403"
+    },
+    "gallica-portraits": {
+      "status": "cooldown",
+      "consecutive_failures": 9,
+      "retry_at": 1791763436.627182,
+      "updated_at": 1791741836.627182,
+      "outage_type": "unavailable",
+      "http_status": 403,
+      "reason": "HTTP 403"
+    },
+    "loc-covers": {
+      "status": "cooldown",
+      "consecutive_failures": 12,
+      "retry_at": 1791758772.8718138,
+      "updated_at": 1791737172.8718138,
+      "outage_type": "unavailable",
+      "http_status": 403,
+      "reason": "Provider cooldown is active"
+    },
+    "gallica-covers": {
+      "status": "cooldown",
+      "consecutive_failures": 9,
+      "retry_at": 1791771445.025163,
+      "updated_at": 1791749845.025163,
+      "outage_type": "unavailable",
+      "http_status": 403,
+      "reason": "HTTP 403"
+    },
+    "publisher-covers": {
+      "status": "exhausted",
+      "updated_at": 1791757381.802181,
+      "consecutive_failures": 0
+    },
+    "google-covers": {
+      "status": "credential_required",
+      "reason": "GOOGLE_BOOKS_API_KEY is required; no requests were sent.",
+      "updated_at": 1791757366.018417
+    },
+    "openlibrary-portraits": {
+      "status": "ready",
+      "updated_at": 1791757832.887121,
+      "consecutive_failures": 0
+    },
+    "wikipedia-covers": {
+      "status": "cooldown",
+      "consecutive_failures": 1,
+      "retry_at": 1791758474.399582,
+      "updated_at": 1791757574.399582,
+      "outage_type": "unavailable",
+      "http_status": 429,
+      "reason": "HTTP 429"
+    },
+    "covers": {
+      "status": "cooldown",
+      "consecutive_failures": 33,
+      "retry_at": 1791758275.666377,
+      "updated_at": 1791757375.666377,
+      "outage_type": "transient",
+      "http_status": 503,
+      "reason": "HTTP 503"
+    },
+    "portraits": {
+      "status": "cooldown",
+      "consecutive_failures": 2,
+      "retry_at": 1791759362.274185,
+      "updated_at": 1791757562.274185,
+      "outage_type": "unavailable",
+      "http_status": 429,
+      "reason": "Provider cooldown is active"
+    },
+    "linked-wikidata-portraits": {
+      "status": "cooldown",
+      "consecutive_failures": 1,
+      "retry_at": 1791758785.439629,
+      "updated_at": 1791757885.439629,
+      "outage_type": "unavailable",
+      "http_status": 429,
+      "reason": "Provider cooldown is active"
+    },
+    "wellcome-portraits": {
+      "status": "ready",
+      "updated_at": 1791757898.602411,
+      "consecutive_failures": 0
+    },
+    "nobel-portraits": {
+      "status": "exhausted",
+      "updated_at": 1791757559.724629,
+      "consecutive_failures": 0
+    },
+    "dbpedia-portraits": {
+      "status": "cooldown",
+      "consecutive_failures": 1,
+      "retry_at": 1791758914.101908,
+      "updated_at": 1791758014.101908,
+      "outage_type": "unavailable",
+      "http_status": 429,
+      "reason": "Provider cooldown is active"
+    },
+    "gnd-portraits": {
+      "status": "ready",
+      "updated_at": 1791758042.872324,
+      "consecutive_failures": 0
+    },
+    "rijksmuseum-portraits": {
+      "status": "ready",
+      "updated_at": 1791757928.9873211,
+      "consecutive_failures": 0
+    },
+    "cached-wikidata-portraits": {
+      "status": "cooldown",
+      "consecutive_failures": 1,
+      "retry_at": 1791758490.573824,
+      "updated_at": 1791757590.573824,
+      "outage_type": "unavailable",
+      "http_status": 429,
+      "reason": "HTTP 429"
+    },
+    "catalog-covers": {
+      "status": "exhausted",
+      "updated_at": 1791757357.82873,
+      "consecutive_failures": 0
+    },
+    "reviewed-covers": {
+      "status": "waiting",
+      "retry_at": 1791758258.962181,
+      "updated_at": 1791757360.403497,
+      "consecutive_failures": 0
+    },
+    "wolnelektury-covers": {
+      "status": "exhausted",
+      "updated_at": 1791757363.97743,
+      "consecutive_failures": 0
+    }
+  },
+  "source_scheduling": {
+    "google-covers": {
+      "empty_records": 0,
+      "empty_seconds": 0,
+      "sample_after": 0
+    },
+    "openlibrary-portraits": {
+      "empty_records": 149,
+      "empty_seconds": 440.81888787378557,
+      "sample_after": 1791758132.887168
+    },
+    "wellcome-portraits": {
+      "empty_records": 764,
+      "empty_seconds": 1109.3390691215172,
+      "sample_after": 1791758198.602433
+    },
+    "nobel-portraits": {
+      "empty_records": 53,
+      "empty_seconds": 1.0129070419352502,
+      "sample_after": 0
+    },
+    "covers": {
+      "empty_records": 9,
+      "empty_seconds": 37.334824041929096,
+      "sample_after": 0
+    },
+    "portraits": {
+      "empty_records": 4,
+      "empty_seconds": 10.120424250373617,
+      "sample_after": 0
+    },
+    "gallica-portraits": {
+      "empty_records": 231,
+      "empty_seconds": 299.91365404543467,
+      "sample_after": 1791221491.7305589
+    },
+    "gallica-covers": {
+      "empty_records": 161,
+      "empty_seconds": 184.32661766698584,
+      "sample_after": 1791221612.779705
+    },
+    "publisher-covers": {
+      "empty_records": 420,
+      "empty_seconds": 91.821961754933,
+      "sample_after": 1791216108.7164018
+    },
+    "wikipedia-covers": {
+      "empty_records": 19,
+      "empty_seconds": 101.42865325137973,
+      "sample_after": 0
+    },
+    "linked-wikidata-portraits": {
+      "empty_records": 130,
+      "empty_seconds": 206.289551083697,
+      "sample_after": 1791757843.483361
+    },
+    "gnd-portraits": {
+      "empty_records": 100,
+      "empty_seconds": 244.14014766877517,
+      "sample_after": 1791758342.872351
+    },
+    "rijksmuseum-portraits": {
+      "empty_records": 160,
+      "empty_seconds": 256.44078312651254,
+      "sample_after": 1791758228.987401
+    },
+    "dbpedia-portraits": {
+      "empty_records": 4,
+      "empty_seconds": 6.072363332845271,
+      "sample_after": 0
+    },
+    "cached-wikidata-portraits": {
+      "empty_records": 1,
+      "empty_seconds": 16.17265204200521,
+      "sample_after": 0
+    },
+    "catalog-covers": {
+      "empty_records": 0,
+      "empty_seconds": 0,
+      "sample_after": 0
+    },
+    "reviewed-covers": {
+      "empty_records": 0,
+      "empty_seconds": 0,
+      "sample_after": 0
+    },
+    "wolnelektury-covers": {
+      "empty_records": 0,
+      "empty_seconds": 0,
+      "sample_after": 0
+    },
+    "loc-covers": {
+      "empty_records": 0,
+      "empty_seconds": 0,
+      "sample_after": 0
+    },
+    "loc-portraits": {
+      "empty_records": 0,
+      "empty_seconds": 0,
+      "sample_after": 0
+    }
+  },
+  "counted_at": 1791758043.888552,
+  "total_works": 8491,
+  "total_people": 5685,
+  "covers_ready": 6777,
+  "portraits_ready": 2081,
+  "missing_covers": 1714,
+  "missing_portraits": 3604,
+  "cover_file_states": {
+    "ready": 6777,
+    "missing_image": 1713,
+    "known_placeholder": 1
+  },
+  "portrait_file_states": {
+    "missing_image": 3604,
+    "ready": 2081
+  },
+  "unresolved_reasons": {
+    "not_attempted": 5012,
+    "identity_review": 103,
+    "known_placeholder": 1,
+    "provider_blocked": 202
+  },
+  "ranked_missing_covers": 1671,
+  "ranked_missing_portraits": 56,
+  "starting_covers_ready": 6777,
+  "starting_portraits_ready": 2081,
+  "retry_at": 1791758132.887168
 }

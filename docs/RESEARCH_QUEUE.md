@@ -1,5 +1,7 @@
 # Research and metadata queue
 
+20 November 2026: owner-requested Hardcore Literature 2027 forecasting research is saved separately in [the report and evidence ledger](../research/benjamin-hardcore-2027/RESEARCH.md). Public-evidence forecast completed; no verified 2027 programme yet. No collection/ranking import or database write. Await an official reveal or new supplied evidence before resolving the forecast; this does not resume other catalog research or media work.
+
 Updated 28 September 2026. [CURRENT_STATE.md](CURRENT_STATE.md) is the dated database inventory; its [machine-readable backlog](../research/_runs/current-state/checkpoint.json) records missing covers, pages, edition verification and portraits. Refresh it with `manage.py project_checkpoint` after meaningful imports.
 
 1. Preserve the broad published rankings and the owner-file updates already saved. General books, literature, nonfiction and philosophy books have broad published comparisons; philosophers and history were expanded by the September 27 reports. Do not restart from the 14/8/6/4/23 illustrated pilot or reimport completed Guardian, McEvoy and Great Books inventories.

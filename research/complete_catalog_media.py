@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse
 import json
+import math
 import fcntl
 import os
 from pathlib import Path
@@ -144,11 +145,17 @@ def main():
     parser.add_argument('--background', action='store_true')
     parser.add_argument('--status', action='store_true')
     parser.add_argument('--stop', action='store_true')
-    parser.add_argument('--max-batches', type=int, default=0, help='Optional validation bound; default drains all queues.')
+    parser.add_argument('--max-batches', type=int, default=0, help='Optional batch limit in addition to the session time budget.')
     parser.add_argument('--batch-seconds', type=int, default=60,
                         help='Soft time budget per alternative-source batch; finish each active record before yielding. 0 disables it.')
+    parser.add_argument('--max-minutes', type=float, default=20,
+                        help='Session time budget; finish the active batch, then stop. Default 20 minutes; 0 is unlimited.')
+    parser.add_argument('--wait-for-retries', action='store_true',
+                        help='Stay running when all available work is waiting for retries; default saves and exits.')
     parser.add_argument('--providers', help='Optional comma-separated provider names for a bounded trial.')
     args = parser.parse_args()
+    if not math.isfinite(args.max_minutes) or args.max_minutes < 0:
+        parser.error('--max-minutes must be finite and zero or positive.')
     if args.max_batches < 0:
         parser.error('--max-batches must be zero or positive.')
     if args.batch_seconds < 0:
@@ -187,7 +194,9 @@ def main():
             pass
         rotate(RUN / 'runner.log')
         options = (['--max-batches', str(args.max_batches)] if args.max_batches else [])
-        options += ['--batch-seconds', str(args.batch_seconds)]
+        options += ['--batch-seconds', str(args.batch_seconds), '--max-minutes', str(args.max_minutes)]
+        if args.wait_for_retries:
+            options += ['--wait-for-retries']
         if args.providers:
             options += ['--providers', args.providers]
         with (RUN / 'runner.log').open('a') as output:
@@ -197,6 +206,7 @@ def main():
         return
     with exclusive('media-completion'), exclusive('supervisor'):
         STOP.unlink(missing_ok=True)
+        deadline = time.monotonic() + args.max_minutes * 60 if args.max_minutes else None
         for sig in (signal.SIGTERM, signal.SIGINT):
             signal.signal(sig, lambda *_: STOP.touch())
         health = read(RUN / 'provider-health.json')
@@ -210,7 +220,8 @@ def main():
                 health[name] = {'status': 'ready'}
         state = {'pid': os.getpid(), 'started_at': time.time(), 'status': 'backing_up',
                  'batches': 0, 'added_this_run': 0, 'covers_saved_this_run': 0,
-                 'portraits_saved_this_run': 0, 'providers': {}, 'cached_downloads': {}}
+                 'portraits_saved_this_run': 0, 'providers': {}, 'cached_downloads': {},
+                 'max_minutes': args.max_minutes, 'wait_for_retries': args.wait_for_retries}
         cached_due = {name: 0 for name, command, *_ in selected
                       if command[0] == 'research/enrich_media_alternatives.py'}
         def save():
@@ -238,6 +249,23 @@ def main():
             save()
             return 0
 
+        inventory_at = time.monotonic()
+
+        def refresh_inventory(force=False):
+            nonlocal inventory_at
+            if force or time.monotonic() - inventory_at >= 300:
+                state.update(remaining_report(health=health))
+                inventory_at = time.monotonic()
+
+        def budget_expired():
+            if deadline is None or time.monotonic() < deadline:
+                return False
+            refresh_inventory(force=True)
+            state.update(status='time_budget_reached')
+            state.pop('current_provider', None)
+            save()
+            return True
+
         def cached_downloads(name):
             """Download checkpoints independently of metadata source health."""
             summary = RUN / f'{name}-cached-stats.json'
@@ -257,7 +285,7 @@ def main():
             if added:
                 scheduling[name] = observe(scheduling.get(name, {}), stats, time.monotonic() - started)
                 wake_catalog_reuse(health, selected, name, added)
-                state.update(remaining_report(health=health))
+                refresh_inventory(force=True)
             if code and not STOP.exists():
                 stats = {**stats, 'worker_failed': True, 'exit_code': code}
             state['cached_downloads'][name] = stats
@@ -274,6 +302,8 @@ def main():
             for name, command, summary, cooldown in selected:
                 if STOP.exists():
                     break
+                if budget_expired():
+                    return 0
                 now = time.time()
                 if name in cached_due and cached_due[name] <= now:
                     cached_downloads(name)
@@ -286,9 +316,12 @@ def main():
                         save()
                         return 0
                     if args.max_batches and state['batches'] >= args.max_batches:
+                        refresh_inventory(force=True)
                         state['status'] = 'batch_limit'
                         state.pop('current_provider', None)
                         save()
+                        return 0
+                    if budget_expired():
                         return 0
                     now = time.time()
                 if not eligible(health.get(name, {}), now):
@@ -347,9 +380,10 @@ def main():
                     elif name in cached_due and stats.get('image_deferred'):
                         cached_due[name] = min(cached_due[name], max(time.time() + 1, timestamp(stats.get('next_retry'))))
                     print(f'{name}: processed {processed}, added {added}; total added this run {state["added_this_run"]}', flush=True)
-                # Counts are current after every batch; image decoding reuses
-                # signatures until a file changes. --status also reads live data.
-                state.update(remaining_report(health=health))
+                # Avoid rereading every provider queue and rewriting the full
+                # backlog after empty batches. Saves, five-minute checkpoints,
+                # explicit --status and session exit still refresh coverage.
+                refresh_inventory(force=bool(not code and stats.get('covered', stats.get('portraits', 0))))
                 if state['missing_covers'] + state['missing_portraits'] == 0:
                     state['status'] = 'complete'
                     state.pop('current_provider', None)
@@ -357,6 +391,7 @@ def main():
                     return 0
                 save()
                 if args.max_batches and state['batches'] >= args.max_batches:
+                    refresh_inventory(force=True)
                     state['status'] = 'batch_limit'
                     state.pop('current_provider', None)
                     save()
@@ -378,7 +413,17 @@ def main():
                 state.update(status='waiting_for_provider', retry_at=min(retries, default=time.time() + 30))
                 state.pop('current_provider', None)
                 save()
-                time.sleep(min(30, max(1, state['retry_at'] - time.time())))
+                if not args.wait_for_retries:
+                    refresh_inventory(force=True)
+                    state['status'] = 'paused_until_retry'
+                    save()
+                    return 0
+                if budget_expired():
+                    return 0
+                pause = min(30, max(1, state['retry_at'] - time.time()))
+                if deadline is not None:
+                    pause = min(pause, max(0, deadline - time.monotonic()))
+                time.sleep(pause)
         state.update(remaining_report(health=health))
         state['status'] = 'stopped'
         state.pop('current_provider', None)

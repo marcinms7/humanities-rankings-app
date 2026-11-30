@@ -83,7 +83,7 @@ class MediaRunnerTests(unittest.TestCase):
                     patch.object(runner.time, 'time', side_effect=lambda: now[0]), \
                     patch.object(runner.time, 'monotonic', side_effect=lambda: now[0]), \
                     patch.object(runner.time, 'sleep', side_effect=sleep), \
-                    patch.object(runner.sys, 'argv', ['runner', '--max-batches', '1']), patch('builtins.print'):
+                    patch.object(runner.sys, 'argv', ['runner', '--max-batches', '1', '--wait-for-retries', '--max-minutes', '0']), patch('builtins.print'):
                 self.assertEqual(runner.main(), 0)
                 state = json.loads((root / 'status.json').read_text())
                 self.assertEqual(state['status'], 'batch_limit')
@@ -175,6 +175,28 @@ class MediaRunnerTests(unittest.TestCase):
         self.assertEqual(code, 2)
         self.assertEqual(state['providers']['fake']['status'], 'worker_failed')
         self.assertEqual(state['batches'], 1)
+
+    def test_time_budget_stops_before_starting_another_worker(self):
+        with patch.object(runner.time, 'monotonic', side_effect=[0, 2000, 2000, 2000]):
+            code, state = self.run_runner({'missing_covers': 1, 'missing_portraits': 1})
+        self.assertEqual(code, 0)
+        self.assertEqual(state['status'], 'time_budget_reached')
+        self.assertEqual(state['batches'], 0)
+
+    def test_empty_batch_does_not_rebuild_inventory_before_final_checkpoint(self):
+        missing = {'missing_covers': 1, 'missing_portraits': 1}
+        code, state = self.run_runner(missing, reports=[missing, missing])
+        self.assertEqual(code, 2)
+        self.assertEqual(state['status'], 'needs_review')
+
+    def test_default_session_exits_instead_of_sleeping_through_cooldown(self):
+        code, state = self.run_runner({'missing_covers': 1, 'missing_portraits': 1},
+            initial_health={'fake': {'status': 'cooldown', 'retry_at': 999999999999}})
+        self.assertEqual(code, 0)
+        self.assertEqual(state['status'], 'paused_until_retry')
+        self.assertEqual(state['batches'], 0)
+        self.assertEqual(state['max_minutes'], 20)
+        self.assertEqual(state['retry_at'], 999999999999)
 
     def test_already_complete_catalog_does_not_wait_for_cooling_provider(self):
         code, state = self.run_runner({'missing_covers': 0, 'missing_portraits': 0},

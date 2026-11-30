@@ -1,18 +1,20 @@
 {
-  "queued": 30,
-  "covered": 3,
-  "processed": 30,
-  "openlibrary_no_safe_cover; internet_archive_no_safe_cover": 23,
-  "openlibrary_error": 3,
-  "openlibrary_ambiguous; internet_archive_no_safe_cover": 1,
-  "provider_errors": 3,
+  "queued": 1,
+  "covered": 0,
+  "processed": 1,
+  "provider_blocked": 1,
+  "provider_errors": 1,
+  "unstarted": 0,
+  "budget_exhausted": false,
+  "provider_outage": true,
+  "retry_after": 1791757495.0992498,
+  "reason": "HTTP 503",
+  "http_status": 503,
+  "outage_type": "transient",
   "states": {
-    "complete": 4169,
-    "identity_review": 51,
-    "pending": 629,
-    "retry_exhausted": 239,
-    "retryable": 87,
-    "unresolved": 1603
+    "unresolved": 1649,
+    "identity_review": 64,
+    "provider_wait": 1
   },
-  "next_retry": 0.0
+  "next_retry": 1791757495.0992498
 }

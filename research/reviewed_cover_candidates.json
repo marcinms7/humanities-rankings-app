@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewed_on": "2026-10-05",
+  "reviewed_on": "2026-10-10",
   "candidates": [
     {
       "work_id": 6619,
@@ -1707,6 +1707,74 @@
           1200
         ],
         "visually_reviewed": true
+      }
+    },
+    {
+      "work_id": 4998,
+      "title": "Chronicle of the Unhewn Throne",
+      "authors": [
+        "Brian Staveley"
+      ],
+      "cover_basis": "representative_work",
+      "source_url": "https://us.macmillan.com/books/9780765396143/chronicleoftheunhewnthrone/",
+      "image_url": "https://mpd-biblio-covers.imgix.net/9780765396143.jpg",
+      "allowed_image_hosts": [
+        "mpd-biblio-covers.imgix.net"
+      ],
+      "image_attribution": "Tor Books / Macmillan complete-series ebook bundle cover. Rights remain with publisher and cover creators.",
+      "evidence": {
+        "title": "Chronicle of the Unhewn Throne",
+        "authors": [
+          "Brian Staveley"
+        ],
+        "isbn": "9780765396143",
+        "note": "Complete original trilogy: The Emperor's Blades, The Providence of Fire, The Last Mortal Bond. Publisher explicitly distinguishes the separate Skullsworn novel. Publisher page accessed and image visually inspected 2026-10-10. Bundle scope verified; no physical page count or existing reading edition inferred.",
+        "image_sha256": "8648f15a2d9faec5821c524cfd6b06102a3299f0cac11c2d30e5197130cf1bde"
+      }
+    },
+    {
+      "work_id": 4860,
+      "title": "Teixcalaan",
+      "authors": [
+        "Arkady Martine"
+      ],
+      "cover_basis": "representative_work",
+      "source_url": "https://us.macmillan.com/books/9781250349484/amemorycalledempireandadesolationcalledpeace/",
+      "image_url": "https://mpd-biblio-covers.imgix.net/9781250349484.jpg",
+      "allowed_image_hosts": [
+        "mpd-biblio-covers.imgix.net"
+      ],
+      "image_attribution": "Tor Books / Macmillan complete-series ebook bundle cover. Rights remain with publisher and cover creators.",
+      "evidence": {
+        "title": "Teixcalaan",
+        "authors": [
+          "Arkady Martine"
+        ],
+        "isbn": "9781250349484",
+        "note": "Publisher labels this The Teixcalaan Series and lists both A Memory Called Empire and A Desolation Called Peace. Complete two-novel bundle. Publisher page accessed and image visually inspected 2026-10-10. Bundle scope verified; no physical page count or existing reading edition inferred.",
+        "image_sha256": "1f34890efebb95974139c04d70856df9acdb8512fe732deaeeb31de2f1807e94"
+      }
+    },
+    {
+      "work_id": 4975,
+      "title": "Raven's Shadow",
+      "authors": [
+        "Anthony Ryan"
+      ],
+      "cover_basis": "representative_work",
+      "source_url": "https://www.thebookbundle.com/products/ravens-shadow-series-anthony-ryan-collection-3-books-set-blood-song-tower-lord-queen-of-fire",
+      "image_url": "https://www.thebookbundle.com/cdn/shop/products/71H0BGoKv9L.jpg?v=1589791764&width=800",
+      "allowed_image_hosts": [
+        "www.thebookbundle.com"
+      ],
+      "image_attribution": "Complete Raven’s Shadow trilogy set image supplied by The Book Bundle; original jackets credited to their publisher and cover creators.",
+      "evidence": {
+        "title": "Raven's Shadow trilogy: Blood Song, Tower Lord, Queen of Fire",
+        "authors": [
+          "Anthony Ryan"
+        ],
+        "note": "Retailer page accessed 2026-10-10 lists all three titles and author. Advertised image visually inspected: all three corresponding jackets present. Complete-set product image, not a single-volume jacket; no page count or publisher-edition identity inferred.",
+        "image_sha256": "062a9112ad9211b237d64dea4772aa9b221a338ee0f11a01194a583f099a8065"
       }
     }
   ]

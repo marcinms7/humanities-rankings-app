@@ -1,0 +1,143 @@
+{
+  "loc-portraits": {
+    "status": "cooldown",
+    "consecutive_failures": 12,
+    "retry_at": 1791758752.777303,
+    "updated_at": 1791737152.777303,
+    "outage_type": "unavailable",
+    "http_status": 403,
+    "reason": "HTTP 403"
+  },
+  "gallica-portraits": {
+    "status": "cooldown",
+    "consecutive_failures": 9,
+    "retry_at": 1791763436.627182,
+    "updated_at": 1791741836.627182,
+    "outage_type": "unavailable",
+    "http_status": 403,
+    "reason": "HTTP 403"
+  },
+  "loc-covers": {
+    "status": "cooldown",
+    "consecutive_failures": 12,
+    "retry_at": 1791758772.8718138,
+    "updated_at": 1791737172.8718138,
+    "outage_type": "unavailable",
+    "http_status": 403,
+    "reason": "Provider cooldown is active"
+  },
+  "gallica-covers": {
+    "status": "cooldown",
+    "consecutive_failures": 9,
+    "retry_at": 1791771445.025163,
+    "updated_at": 1791749845.025163,
+    "outage_type": "unavailable",
+    "http_status": 403,
+    "reason": "HTTP 403"
+  },
+  "publisher-covers": {
+    "status": "exhausted",
+    "updated_at": 1791757381.802181,
+    "consecutive_failures": 0
+  },
+  "google-covers": {
+    "status": "credential_required",
+    "reason": "GOOGLE_BOOKS_API_KEY is required; no requests were sent.",
+    "updated_at": 1791757366.018417
+  },
+  "openlibrary-portraits": {
+    "status": "ready",
+    "updated_at": 1791757832.887121,
+    "consecutive_failures": 0
+  },
+  "wikipedia-covers": {
+    "status": "cooldown",
+    "consecutive_failures": 1,
+    "retry_at": 1791758474.399582,
+    "updated_at": 1791757574.399582,
+    "outage_type": "unavailable",
+    "http_status": 429,
+    "reason": "HTTP 429"
+  },
+  "covers": {
+    "status": "cooldown",
+    "consecutive_failures": 33,
+    "retry_at": 1791758275.666377,
+    "updated_at": 1791757375.666377,
+    "outage_type": "transient",
+    "http_status": 503,
+    "reason": "HTTP 503"
+  },
+  "portraits": {
+    "status": "cooldown",
+    "consecutive_failures": 2,
+    "retry_at": 1791759362.274185,
+    "updated_at": 1791757562.274185,
+    "outage_type": "unavailable",
+    "http_status": 429,
+    "reason": "Provider cooldown is active"
+  },
+  "linked-wikidata-portraits": {
+    "status": "cooldown",
+    "consecutive_failures": 1,
+    "retry_at": 1791758785.439629,
+    "updated_at": 1791757885.439629,
+    "outage_type": "unavailable",
+    "http_status": 429,
+    "reason": "Provider cooldown is active"
+  },
+  "wellcome-portraits": {
+    "status": "ready",
+    "updated_at": 1791757898.602411,
+    "consecutive_failures": 0
+  },
+  "nobel-portraits": {
+    "status": "exhausted",
+    "updated_at": 1791757559.724629,
+    "consecutive_failures": 0
+  },
+  "dbpedia-portraits": {
+    "status": "cooldown",
+    "consecutive_failures": 1,
+    "retry_at": 1791758914.101908,
+    "updated_at": 1791758014.101908,
+    "outage_type": "unavailable",
+    "http_status": 429,
+    "reason": "Provider cooldown is active"
+  },
+  "gnd-portraits": {
+    "status": "ready",
+    "updated_at": 1791758042.872324,
+    "consecutive_failures": 0
+  },
+  "rijksmuseum-portraits": {
+    "status": "ready",
+    "updated_at": 1791757928.9873211,
+    "consecutive_failures": 0
+  },
+  "cached-wikidata-portraits": {
+    "status": "cooldown",
+    "consecutive_failures": 1,
+    "retry_at": 1791758490.573824,
+    "updated_at": 1791757590.573824,
+    "outage_type": "unavailable",
+    "http_status": 429,
+    "reason": "HTTP 429"
+  },
+  "catalog-covers": {
+    "status": "exhausted",
+    "updated_at": 1791757357.82873,
+    "consecutive_failures": 0
+  },
+  "reviewed-covers": {
+    "status": "waiting",
+    "retry_at": 1791758258.962181,
+    "updated_at": 1791757360.403497,
+    "consecutive_failures": 0
+  },
+  "wolnelektury-covers": {
+    "status": "exhausted",
+    "updated_at": 1791757363.97743,
+    "consecutive_failures": 0
+  }
+}

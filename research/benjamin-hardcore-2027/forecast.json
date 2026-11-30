@@ -1,0 +1,241 @@
+{
+  "as_of": "2026-11-20",
+  "event_definition": "Substantive assigned discussion/course in2027; main or supporting, excluding passing recommendations and existing-back-catalogue access.",
+  "method": "Structured judgement informed by observed history and direct intentions. Not fitted regression, calibrated output, or statistical confidence intervals. Rounded to5points. Ranges are judgemental sensitivity bands.",
+  "candidates": [
+    {
+      "title": "The Guermantes Way",
+      "author": "Marcel Proust",
+      "probability_percent": 55,
+      "low_percent": 35,
+      "high_percent": 70,
+      "role": "Main continuation",
+      "evidence_and_limit": "Explicit conditional long-term completion plan after2026I-II; no2027 promise",
+      "source_ids": "ind_2026_schedule_transcript"
+    },
+    {
+      "title": "Sodom and Gomorrah / Cities of the Plain",
+      "author": "Marcel Proust",
+      "probability_percent": 40,
+      "low_percent": 20,
+      "high_percent": 60,
+      "role": "Possible paired continuation",
+      "evidence_and_limit": "Could pair withGuermantes; strongly correlated, pace uncertain",
+      "source_ids": "ind_2026_schedule_transcript"
+    },
+    {
+      "title": "Musashi",
+      "author": "Eiji Yoshikawa",
+      "probability_percent": 35,
+      "low_percent": 20,
+      "high_percent": 50,
+      "role": "Main epic",
+      "evidence_and_limit": "Repeated direct favorite and2020programme intention; weak timing",
+      "source_ids": "pref-30books-2019,pref-japanese-2020,pref-podcast-plan-2020"
+    },
+    {
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "probability_percent": 30,
+      "low_percent": 15,
+      "high_percent": 45,
+      "role": "Main genre fiction",
+      "evidence_and_limit": "Direct2019personal choice plus2026genre enthusiasm; many rivals",
+      "source_ids": "pref-30books-2019,ind_2026_schedule_transcript"
+    },
+    {
+      "title": "Heart of Darkness",
+      "author": "Joseph Conrad",
+      "probability_percent": 25,
+      "low_percent": 10,
+      "high_percent": 40,
+      "role": "Main or standalone",
+      "evidence_and_limit": "Personal favorite, thesis, renewed2026affinity; old fatigue counternote",
+      "source_ids": "pref-30books-2019,pref-childrens-2026,ROOT-011"
+    },
+    {
+      "title": "To the Lighthouse",
+      "author": "Virginia Woolf",
+      "probability_percent": 25,
+      "low_percent": 10,
+      "high_percent": 40,
+      "role": "Main modernist",
+      "evidence_and_limit": "Author affinity, modernist pattern; weak title evidence, many rivalWoolfworks",
+      "source_ids": "pref-oxford-self-study-2019,pref-december-tbr-2019"
+    },
+    {
+      "title": "The Stand",
+      "author": "Stephen King",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Main/horror epic",
+      "evidence_and_limit": "Direct favorite, horror/genre fit; oldsignal and longbook",
+      "source_ids": "pref-30books-2019"
+    },
+    {
+      "title": "Underworld",
+      "author": "Don DeLillo",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Main postmodernist",
+      "evidence_and_limit": "Explicit2020plan; no recent commitment, competes for workload",
+      "source_ids": "pref-podcast-plan-2020"
+    },
+    {
+      "title": "Demons / The Devils",
+      "author": "Fyodor Dostoevsky",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Main Russian novel",
+      "evidence_and_limit": "Remaining major gap; Idiot just2026, no annualDostoevsky rule",
+      "source_ids": "ind_current_contents,EARLY-02"
+    },
+    {
+      "title": "The Two Towers",
+      "author": "J. R. R. Tolkien",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Possible continuation",
+      "evidence_and_limit": "Fellowship-focused2023lectures; fullscope unverified, no future promise",
+      "source_ids": "EARLY-02,EARLY-11"
+    },
+    {
+      "title": "The Magic Mountain",
+      "author": "Thomas Mann",
+      "probability_percent": 15,
+      "low_percent": 5,
+      "high_percent": 30,
+      "role": "Main challenge",
+      "evidence_and_limit": "Fits intellectual-European challenge; no strong work-specific scheduling signal",
+      "source_ids": "EARLY-02"
+    },
+    {
+      "title": "The Aeneid",
+      "author": "Virgil",
+      "probability_percent": 30,
+      "low_percent": 15,
+      "high_percent": 45,
+      "role": "Parallel epic",
+      "evidence_and_limit": "Namedself-studycanon; plausible follow-on toGreek/Romanreading, inferredsequence",
+      "source_ids": "pref-reading-list,ind_sitemap"
+    },
+    {
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "probability_percent": 25,
+      "low_percent": 10,
+      "high_percent": 40,
+      "role": "Children's classic",
+      "evidence_and_limit": "Recentpositive named reading; no dominance over eight namedalternatives",
+      "source_ids": "pref-childrens-2026,pref-2026-schedule-audio"
+    },
+    {
+      "title": "Winnie-the-Pooh",
+      "author": "A. A. Milne",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Children's classic",
+      "evidence_and_limit": "Recentdirectmentions; competing single-slotcandidate",
+      "source_ids": "pref-childrens-2026"
+    },
+    {
+      "title": "The Hobbit",
+      "author": "J. R. R. Tolkien",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Children's classic",
+      "evidence_and_limit": "Recentdirectmentions; competing single-slotcandidate",
+      "source_ids": "pref-childrens-2026"
+    },
+    {
+      "title": "Nicomachean Ethics",
+      "author": "Aristotle",
+      "probability_percent": 30,
+      "low_percent": 15,
+      "high_percent": 45,
+      "role": "Foundational thought",
+      "evidence_and_limit": "Explicitpersonal touchstone; alreadypublicpodcast2020, no newcoursepromise",
+      "source_ids": "pref-reading-list,pref-podcast-plan-2020"
+    },
+    {
+      "title": "Man and His Symbols",
+      "author": "Carl Jung",
+      "probability_percent": 25,
+      "low_percent": 10,
+      "high_percent": 40,
+      "role": "Foundational thought",
+      "evidence_and_limit": "Affinity andoldplan; alreadypublicpodcast2020, no newcoursepromise",
+      "source_ids": "pref-podcast-plan-2020,pref-love-2020"
+    },
+    {
+      "title": "Purgatorio",
+      "author": "Dante",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Parallel continuation",
+      "evidence_and_limit": "AfterInferno2024; no explicit2027promise",
+      "source_ids": "ind_current_contents,pref-reading-list"
+    },
+    {
+      "title": "Our Mutual Friend",
+      "author": "Charles Dickens",
+      "probability_percent": 20,
+      "low_percent": 5,
+      "high_percent": 35,
+      "role": "Seasonal title, fragile conditionalguess",
+      "evidence_and_limit": "2026secret title unavailable; may already occupy2026slot",
+      "source_ids": "ind_2026_schedule_transcript,ind_2026_dickens_reveal"
+    }
+  ],
+  "categories": [
+    {
+      "event": "Year-endDickens",
+      "probability_percent": 95,
+      "range": [
+        85,
+        99
+      ]
+    },
+    {
+      "event": "Anotherdesignatedchildrensclassic",
+      "probability_percent": 85,
+      "range": [
+        65,
+        95
+      ]
+    },
+    {
+      "event": "Foundationalthoughtstrand",
+      "probability_percent": 80,
+      "range": [
+        60,
+        90
+      ]
+    },
+    {
+      "event": "Newsciencefictionorfantasyselection",
+      "probability_percent": 60,
+      "range": [
+        40,
+        75
+      ]
+    },
+    {
+      "event": "AtleastonefurtherProustvolume",
+      "probability_percent": 60,
+      "range": [
+        35,
+        75
+      ]
+    }
+  ],
+  "dependence": "Proustvolumes correlated; children compete; longnovels compete for limitedslots. Marginals do not sum100.",
+  "validation": "No genuine out-of-sample backtest or accuracy claim possible with retrieved evidence; outcome pending."
+}

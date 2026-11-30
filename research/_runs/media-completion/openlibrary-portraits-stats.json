@@ -1,12 +1,17 @@
 {
-  "processed": 18,
-  "covered": 10,
-  "provider_errors": 2,
+  "processed": 20,
+  "covered": 0,
+  "provider_errors": 0,
+  "image_deferred": 0,
+  "queued": 60,
+  "cached_waiting": 0,
+  "cached_next_retry": null,
+  "yielded_for_time_budget": true,
   "states": {
-    "complete": 454,
-    "pending": 4502,
-    "retryable": 35,
-    "unresolved": 574
+    "unresolved": 2429,
+    "provider_wait": 6,
+    "pending": 1169
   },
-  "next_retry": 1790634841.9416819
+  "next_retry": 1791655202.0406091,
+  "elapsed_seconds": 60.9
 }

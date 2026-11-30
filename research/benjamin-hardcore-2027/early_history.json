@@ -1,0 +1,1721 @@
+{
+  "target": "benjamin-hardcore-2027",
+  "as_of": "2026-11-20",
+  "scope": "History reconstruction for programme forecast; no database import or merit ranking",
+  "history_start": "2021-02",
+  "main_read_definition": "New sustained novel courses in annual main programme, including novel sequences as one course; exclude seasonal Dickens, epic poetry, short-story courses, thinkers and carry-over long-term projects. Provisional reconstruction, not verbatim full paid syllabus.",
+  "main_novel_titles_by_year": {
+    "2021": [
+      "Anna Karenina",
+      "Crime and Punishment",
+      "Persuasion",
+      "Siddhartha",
+      "Don Quixote",
+      "Les Misérables"
+    ],
+    "2022": [
+      "Wuthering Heights",
+      "Moby-Dick",
+      "Blood Meridian",
+      "Ulysses",
+      "Dracula"
+    ],
+    "2023": [
+      "War and Peace",
+      "The Brothers Karamazov",
+      "Orlando",
+      "The Fellowship of the Ring (Lord of the Rings project; scope caveat)",
+      "The Count of Monte Cristo",
+      "Invisible Man",
+      "Jane Eyre",
+      "Gravity's Rainbow"
+    ],
+    "2024": [
+      "East of Eden",
+      "The Master and Margarita",
+      "Pride and Prejudice",
+      "The Tale of Genji",
+      "Infinite Jest",
+      "Song of Solomon",
+      "Far from the Madding Crowd"
+    ]
+  },
+  "seasonal_dickens_by_year": {
+    "2021": "Great Expectations",
+    "2022": "The Mystery of Edwin Drood",
+    "2023": "A Tale of Two Cities",
+    "2024": "David Copperfield"
+  },
+  "main_novel_counts": {
+    "2021": 6,
+    "2022": 5,
+    "2023": 8,
+    "2024": 7
+  },
+  "main_repeats_2021_2024": 0,
+  "limitations": [
+    "2021 rest-of-year original syllabus locked; no assertion that all main assignments recovered.",
+    "2022 public sitemap starts February; Jan Wuthering supported by current contents and public January 3 2022 YouTube metadata.",
+    "Dates in inherited rows are first visible dated lectures, not exact planned monthly windows.",
+    "Never treat ubiquitous updated YouTube description links as evidence that linked books were read in the video publication year.",
+    "Long-term Proust project announced 2021 and later restarted, so its recurrence is not a new-book repeat in this denominator.",
+    "Some fan lists omit proven reads and combine projects; they are corroboration only.",
+    "2023 Tolkien slot has limited scope: Fellowship of the Ring evidenced by fan list and three first-volume lecture titles; whole Lord of Rings course heading does not establish completion of Two Towers or Return of King."
+  ],
+  "sources": [
+    {
+      "source_id": "EARLY-01",
+      "url": "https://benjaminmcevoy.com/join-hardcore-literature-book-club/",
+      "title": "2021 launch and original spring syllabus",
+      "published_date": "2021-02-12",
+      "access_note": "Public article read. Club commenced February 2021, Anna Karenina first; April Crime and Punishment, May Persuasion, June Proust project announced. Short stories and poetry were explicitly supplementary.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-02",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/hardcore-book-48439779",
+      "title": "Current book club contents index",
+      "published_date": "2021-03-07",
+      "access_note": "Public full index read. Current body updated June 2026. Supports series membership and main/supporting distinction, but original post date must not be applied to every linked book.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-03",
+      "url": "https://www.patreon.com/hardcoreliterature/sitemap",
+      "title": "Public dated lecture archive",
+      "published_date": null,
+      "access_note": "Public archive read for 2022-2024 dated launches and seasonal Dickens. Starts February 2022; all supporting plays/stories cannot be counted as main annual slots.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-04",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/hardcore-book-of-48821583",
+      "title": "Schedule for rest of 2021",
+      "published_date": "2021-03-17",
+      "access_note": "Public header/date read; contents locked, no complete syllabus extracted.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-05",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/hardcore-book-75171674",
+      "title": "Annual 2023 schedule",
+      "published_date": "2022-11-27",
+      "access_note": "Public header/date and attachment identity read; contents locked.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-06",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/revealing-book-93824864",
+      "title": "Annual 2024 reveal",
+      "published_date": "2023-11-30",
+      "access_note": "Public header/date and attachment identity read; contents locked.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-07",
+      "url": "https://www.youtube.com/watch?v=wZN-ed1ob_M",
+      "title": "Public annual 2022 reveal",
+      "published_date": "2021-11-19",
+      "access_note": "Search-returned video metadata and chapter descriptions inspected; open failed. Winter/spring/summer/autumn plus ongoing-project structure visible. Not counted as full video/transcript reviewed.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": false
+    },
+    {
+      "source_id": "EARLY-08",
+      "url": "https://www.youtube.com/watch?v=zr3c9LVq9c4",
+      "title": "Public annual 2023 reveal",
+      "published_date": "2022-11-27",
+      "access_note": "Search-returned video metadata and chapter descriptions inspected; open failed. Annual programme followed by long-term projects. Not counted as full video/transcript reviewed.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": false
+    },
+    {
+      "source_id": "EARLY-09",
+      "url": "https://www.youtube.com/watch?v=lVTJ3IsrCNU",
+      "title": "Public annual 2024 reveal",
+      "published_date": "2023-11-30",
+      "access_note": "Search-returned video metadata and chapter descriptions inspected; open exposed no transcript. Annual programme followed by long-term projects. Not counted as full video/transcript reviewed.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": false
+    },
+    {
+      "source_id": "EARLY-10",
+      "url": "https://www.listchallenges.com/the-book-club-schedule-for-2022-hardcore",
+      "title": "Secondary transcription of 2022 programme",
+      "published_date": null,
+      "access_note": "Read full fan list: Wuthering Heights, Lear, Hamlet, Macbeth, Blood Meridian, Republic, Modernism introduction, Ulysses, Dracula, Lost Stradivarius, Proust. Incomplete: excludes actual 2022 Moby-Dick and seasonal Dickens, so not a complete denominator.",
+      "consulted_on": "2026-11-20",
+      "family": "secondary",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-11",
+      "url": "https://www.listchallenges.com/book-club-schedule-for-2023-hardcore-literature",
+      "title": "Secondary transcription of 2023 programme",
+      "published_date": null,
+      "access_note": "Read full fan list: War and Peace, Brothers Karamazov, Orlando, Munro selections, Fellowship of Ring, Count Monte Cristo, Invisible Man, Jane Eyre, Paradise Lost, Gravity Rainbow, Proust, four seasonal plays. Actual club lecture names use Lord of Rings whole-work identity.",
+      "consulted_on": "2026-11-20",
+      "family": "secondary",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-12",
+      "url": "https://www.listchallenges.com/the-book-club-schedule-for-2024-hardcore",
+      "title": "Secondary transcription of 2024 programme",
+      "published_date": null,
+      "access_note": "Read full fan list: East of Eden, Whitman Leaves of Grass, Master and Margarita, Pride and Prejudice, Moliere plays, Genji, Infinite Jest, Song of Solomon, Inferno, Far Madding Crowd, Shakespeare complete works. Excludes thinkers and seasonal Dickens, so not complete syllabus.",
+      "consulted_on": "2026-11-20",
+      "family": "secondary",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-13",
+      "url": "https://www.tapesearch.com/episode/ep-48-book-club-schedule-for-2022/CMTz3HihrHZ8NcWz89yw6u",
+      "title": "2022 reveal podcast transcript preview",
+      "published_date": "2021-12-22",
+      "access_note": "Read public first two minutes. McEvoy explicitly identifies podcast as audio of pre-existing YouTube schedule video, so not independent selection evidence. Remainder login-restricted.",
+      "consulted_on": "2026-11-20",
+      "family": "secondary",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-14",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/start-here-anna-47446451",
+      "title": "Anna Karenina launch",
+      "published_date": "2021-02-12",
+      "access_note": "Public header/date and short preview read; confirms introductory launch, no paid material accessed.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-15",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-prepare-49355341",
+      "title": "Crime and Punishment launch",
+      "published_date": "2021-03-29",
+      "access_note": "Public header/date read; preparations precede April reading in original spring syllabus.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-16",
+      "url": "https://www.patreon.com/posts/persuading-you-51211742",
+      "title": "Persuasion launch",
+      "published_date": "2021-05-13",
+      "access_note": "Public header/date read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-17",
+      "url": "https://www.patreon.com/posts/deep-analysis-of-53488772",
+      "title": "Siddhartha first-part lecture",
+      "published_date": "2021-07-09",
+      "access_note": "Public header/date read; supports 2021 sustained whole-novel course membership.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-18",
+      "url": "https://www.patreon.com/posts/how-to-read-don-54055616",
+      "title": "Don Quixote introduction",
+      "published_date": "2021-07-24",
+      "access_note": "Public header/date read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-19",
+      "url": "https://www.patreon.com/posts/why-read-les-56222637",
+      "title": "Les Misérables launch",
+      "published_date": "2021-09-16",
+      "access_note": "Public header/date read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-20",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-58971205",
+      "title": "Great Expectations seasonal launch",
+      "published_date": "2021-11-21",
+      "access_note": "Public header/date read; corroborates first seasonal Dickens.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-21",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-moby-62185828",
+      "title": "Moby-Dick launch",
+      "published_date": "2022-02-06",
+      "access_note": "Public header/date read; actual 2022 main read omitted by fan schedule.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-22",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-by-64532449",
+      "title": "Blood Meridian launch",
+      "published_date": "2022-03-31",
+      "access_note": "Public header/date read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-23",
+      "url": "https://www.patreon.com/posts/gothic-and-rise-72827190",
+      "title": "Dracula launch",
+      "published_date": "2022-10-03",
+      "access_note": "Public header/date and preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-24",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-war-76637369",
+      "title": "War and Peace launch",
+      "published_date": "2023-01-01",
+      "access_note": "Public header/date and introductory preview read. Earlier project rows started at first chapter lecture Jan 7; introductory launch Jan 1 is more precise.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-25",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-john-95971344",
+      "title": "East of Eden launch",
+      "published_date": "2024-01-06",
+      "access_note": "Public header/date and preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-26",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/hardcore-book-58897261",
+      "title": "Annual2022 reveal",
+      "published_date": "2021-11-19",
+      "access_note": "Public header/date read; confirms annual reveal time. Contents locked.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-27",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/translation-for-79589497",
+      "title": "Brothers Karamazov preparatory launch",
+      "published_date": "2023-03-05",
+      "access_note": "Public translation-guide header/date read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-28",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-82993114",
+      "title": "Orlando introductory launch",
+      "published_date": "2023-05-14",
+      "access_note": "Public header/date and introductory preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-29",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-of-85462572",
+      "title": "Count Monte Cristo introductory launch",
+      "published_date": "2023-07-02",
+      "access_note": "Public header/date and introductory preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-30",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-man-88971953",
+      "title": "Invisible Man introductory launch",
+      "published_date": "2023-09-10",
+      "access_note": "Public header/date and introductory preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-31",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-jane-90093594",
+      "title": "Jane Eyre introductory launch",
+      "published_date": "2023-09-30",
+      "access_note": "Public header/date and introductory preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-32",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-92742504",
+      "title": "Gravity Rainbow introductory launch",
+      "published_date": "2023-11-13",
+      "access_note": "Public header/date and short literary preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-33",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-and-99123368",
+      "title": "Master Margarita introductory launch",
+      "published_date": "2024-02-25",
+      "access_note": "Public header/date and introductory preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-34",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-jane-102273602",
+      "title": "Pride Prejudice introductory launch",
+      "published_date": "2024-04-14",
+      "access_note": "Public header/date and short literary preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-35",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-tale-104522581",
+      "title": "Tale Genji introductory launch",
+      "published_date": "2024-05-19",
+      "access_note": "Public header/date and introductory preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-36",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-jest-107604743",
+      "title": "Infinite Jest introductory launch",
+      "published_date": "2024-07-07",
+      "access_note": "Public header/date and introductory preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-37",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-song-111591206",
+      "title": "Song Solomon introductory launch",
+      "published_date": "2024-09-08",
+      "access_note": "Public header/date and introductory preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-38",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-far-115266021",
+      "title": "Far Madding Crowd introductory launch",
+      "published_date": "2024-11-03",
+      "access_note": "Public header/date and introductory preview read.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-39",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/how-to-read-j-r-83712960",
+      "title": "Lord Rings introduction",
+      "published_date": "2023-05-29",
+      "access_note": "Public header/date and intro preview opened by clicking current contents index; initial direct open failed. Does not specify which volumes.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-40",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/lord-of-rings-of-84367798",
+      "title": "Tolkien Shadow of the Past",
+      "published_date": "2023-06-11",
+      "access_note": "Public header/date and Frodo quotation preview inspected; first of three listed Tolkien lectures.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-41",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/lord-of-rings-to-84911242",
+      "title": "Tolkien One Ring to Rule Them All",
+      "published_date": "2023-06-22",
+      "access_note": "Public header/date and Road quotation preview inspected; second of three listed Tolkien lectures.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    },
+    {
+      "source_id": "EARLY-42",
+      "url": "https://www.patreon.com/hardcoreliterature/posts/lord-of-rings-of-85669625",
+      "title": "Tolkien Breaking of Fellowship",
+      "published_date": "2023-07-06",
+      "access_note": "Public header/date and Gandalf/Frodo quotation preview inspected; final listed Tolkien lecture. Together with fan list points to Fellowship-only scope; inference, not access to paid lecture content.",
+      "consulted_on": "2026-11-20",
+      "family": "primary_creator",
+      "count_as_consulted": true
+    }
+  ],
+  "all_reviewed_archive_rows": [
+    {
+      "title": "Anna Karenina",
+      "author": "Leo Tolstoy",
+      "group": "Feb 12, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/start-here-anna-47446451",
+      "year": 2021,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "group": "Mar 29, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/how-to-prepare-49355341",
+      "year": 2021,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "A Living Relic",
+      "author": "Ivan Turgenev",
+      "group": "Apr 25, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/turgenevs-live-50447204",
+      "year": 2021,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Persuasion",
+      "author": "Jane Austen",
+      "group": "May 13, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/persuading-you-51211742",
+      "year": 2021,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Library of Babel",
+      "author": "Jorge Luis Borges",
+      "group": "May 28, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/jorge-luis-of-51797542",
+      "year": 2021,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Marriage of Heaven and Hell",
+      "author": "William Blake",
+      "group": "Jun 2, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/prophetic-poetry-52004674 Lecture covers Proverbs of Hell, an excerpt from The Marriage of Heaven and Hell.",
+      "year": 2021,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Siddhartha",
+      "author": "Hermann Hesse",
+      "group": "Jul 9, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/deep-analysis-of-53488772",
+      "year": 2021,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Don Quixote",
+      "author": "Miguel de Cervantes",
+      "group": "Jul 24, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/how-to-read-don-54055616",
+      "year": 2021,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Les Misérables",
+      "author": "Victor Hugo",
+      "group": "Sep 16, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/why-read-les-56222637",
+      "year": 2021,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "group": "Oct 27, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/mary-shelleys-57935620",
+      "year": 2021,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Self-Reliance",
+      "author": "Ralph Waldo Emerson",
+      "group": "Nov 7, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/hardcoreliterature/posts/emersons-self-58407527",
+      "year": 2021,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "group": "Nov 17, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/serial-reading-58765989 Serial-reading guide issued in November 2021; lectures continued in 2022.",
+      "year": 2021,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Great Expectations",
+      "author": "Charles Dickens",
+      "group": "Nov 21, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/hardcoreliterature/posts/how-to-read-58971205",
+      "year": 2021,
+      "classification": "seasonal_dickens",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "group": "Dec 23, 2021",
+      "note": "Public post title and date confirm membership; paid lecture content was not accessed. https://www.patreon.com/posts/christmas-carol-60253601",
+      "year": 2021,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Wuthering Heights",
+      "author": "Emily Brontë",
+      "group": "2022 · Feb 3 public archive",
+      "sort": 1,
+      "note": "Dated lecture/reading evidence: Lecture Four for Wuthering Heights: Ripeness is All (Ch. 21-27). https://www.patreon.com/hardcoreliterature/posts/lecture-four-for-62058484",
+      "year": 2022,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Moby-Dick",
+      "author": "Herman Melville",
+      "group": "2022 · Feb 6 public archive",
+      "sort": 2,
+      "note": "Dated lecture/reading evidence: How to Read Moby Dick by Herman Melville. https://www.patreon.com/hardcoreliterature/posts/how-to-read-moby-62185828",
+      "year": 2022,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "group": "2022 · Feb 14 public archive",
+      "sort": 7,
+      "note": "Dated lecture/reading evidence: Middlemarch Serial Reading Check-in Questions (Books 1-2). https://www.patreon.com/hardcoreliterature/posts/middlemarch-in-1-62538882",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Hamlet",
+      "author": "William Shakespeare",
+      "group": "2022 · Feb 16 public archive",
+      "sort": 8,
+      "note": "Dated lecture/reading evidence: Reacting to Different Hamlet Adaptations (Film Watch-along). https://www.patreon.com/hardcoreliterature/posts/reacting-to-film-62635262",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Macbeth",
+      "author": "William Shakespeare",
+      "group": "2022 · Feb 18 public archive",
+      "sort": 9,
+      "note": "Dated lecture/reading evidence: How to Read Shakespeare's Macbeth (Banquets of Blood, Pre-Play Preparation). https://www.patreon.com/hardcoreliterature/posts/how-to-read-of-62691602",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Anxiety of Influence",
+      "author": "Harold Bloom",
+      "group": "2022 · Feb 22 public archive",
+      "sort": 11,
+      "note": "Dated lecture/reading evidence: The Anxiety of Influence (Harold Bloom). https://www.patreon.com/hardcoreliterature/posts/anxiety-of-bloom-62907462",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Swann's Way",
+      "author": "Marcel Proust",
+      "group": "2022 · Mar 11 public archive",
+      "sort": 19,
+      "note": "Dated lecture/reading evidence: Pascal's Wager (Close Reading of Proust). https://www.patreon.com/hardcoreliterature/posts/pascals-wager-of-63660396",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Romeo and Juliet",
+      "author": "William Shakespeare",
+      "group": "2022 · Mar 15 public archive",
+      "sort": 21,
+      "note": "Dated lecture/reading evidence: How to Read Shakespeare's Romeo and Juliet (Star-Crossed Lovers, Pre-Play Preparation). https://www.patreon.com/hardcoreliterature/posts/how-to-read-and-63828414",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Book of Jonah",
+      "author": "",
+      "group": "2022 · Mar 24 public archive",
+      "sort": 27,
+      "note": "Dated lecture/reading evidence: Reading the Bible as Great Literature: The Book of Jonah (Lecture One). https://www.patreon.com/hardcoreliterature/posts/reading-bible-as-64208470",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Blood Meridian",
+      "author": "Cormac McCarthy",
+      "group": "2022 · Mar 31 public archive",
+      "sort": 30,
+      "note": "Dated lecture/reading evidence: How to Read Blood Meridian by Cormac McCarthy. https://www.patreon.com/hardcoreliterature/posts/how-to-read-by-64532449",
+      "year": 2022,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Othello",
+      "author": "William Shakespeare",
+      "group": "2022 · Apr 9 public archive",
+      "sort": 35,
+      "note": "Dated lecture/reading evidence: How to Read Shakespeare's Othello (Pre-Play Prep). https://www.patreon.com/hardcoreliterature/posts/how-to-read-pre-64925232",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Republic",
+      "author": "Plato",
+      "group": "2022 · Apr 11 public archive",
+      "sort": 36,
+      "note": "Dated lecture/reading evidence: How to Read Plato's Republic (10 Tips). https://www.patreon.com/hardcoreliterature/posts/how-to-read-10-65009526",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Sonnets",
+      "author": "William Shakespeare",
+      "group": "2022 · Apr 21 public archive",
+      "sort": 40,
+      "note": "Dated lecture/reading evidence: Shakespeare's 7th Sonnet (Hardcore Analysis). https://www.patreon.com/hardcoreliterature/posts/shakespeares-7th-65419152",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Road",
+      "author": "Cormac McCarthy",
+      "group": "2022 · May 2 public archive",
+      "sort": 47,
+      "note": "Dated lecture/reading evidence: 'The Road' by Cormac McCarthy [Podcast]. https://www.patreon.com/hardcoreliterature/posts/road-by-cormac-65904000",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Book of Job",
+      "author": "",
+      "group": "2022 · May 11 public archive",
+      "sort": 51,
+      "note": "Dated lecture/reading evidence: Reading the Bible as Great Literature: The Book of Job (Lecture Two). https://www.patreon.com/hardcoreliterature/posts/reading-bible-as-66291839",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Antony and Cleopatra",
+      "author": "William Shakespeare",
+      "group": "2022 · May 13 public archive",
+      "sort": 52,
+      "note": "Dated lecture/reading evidence: How to Read Shakespeare's Antony and Cleopatra (Pre-Play Preparation). https://www.patreon.com/hardcoreliterature/posts/how-to-read-and-66375551",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Clarissa",
+      "author": "Samuel Richardson",
+      "group": "2022 · Jun 1 public archive",
+      "sort": 62,
+      "note": "Dated lecture/reading evidence: How to Read Clarissa by Samuel Richardson (10 Tips). https://www.patreon.com/hardcoreliterature/posts/how-to-read-by-67192557",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "A Midsummer Night's Dream",
+      "author": "William Shakespeare",
+      "group": "2022 · Jun 20 public archive",
+      "sort": 70,
+      "note": "Dated lecture/reading evidence: How to Read A Midsummer Night's Dream (Pre-Play Preparation). https://www.patreon.com/hardcoreliterature/posts/how-to-read-pre-68014110",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Ulysses",
+      "author": "James Joyce",
+      "group": "2022 · Jun 29 public archive",
+      "sort": 73,
+      "note": "Dated lecture/reading evidence: Deep Reading Reflection & James Joyce's Ulysses. https://www.patreon.com/hardcoreliterature/posts/deep-reading-68416673",
+      "year": 2022,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "As You Like It",
+      "author": "William Shakespeare",
+      "group": "2022 · Aug 3 public archive",
+      "sort": 88,
+      "note": "Dated lecture/reading evidence: How to Read Shakespeare's As You Like It (Pre-Play Preparation). https://www.patreon.com/hardcoreliterature/posts/how-to-read-as-70007569",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Much Ado About Nothing",
+      "author": "William Shakespeare",
+      "group": "2022 · Sep 12 public archive",
+      "sort": 105,
+      "note": "Dated lecture/reading evidence: How to Read Much Ado About Nothing (Shakespeare Pre-Play Preparation). https://www.patreon.com/hardcoreliterature/posts/how-to-read-much-71874580",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "group": "2022 · Oct 3 public archive",
+      "sort": 113,
+      "note": "Dated lecture/reading evidence: Gothic Literature and the Rise of the Vampire (Introductory Lecture for Bram Stoker's Dracula). https://www.patreon.com/hardcoreliterature/posts/gothic-and-rise-72827190",
+      "year": 2022,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Lost Stradivarius",
+      "author": "John Meade Falkner",
+      "group": "2022 · Oct 30 public archive",
+      "sort": 124,
+      "note": "Dated lecture/reading evidence: The Lost Stradivarius Lecture: Evil Spirits, Possession & the Power of Music. https://www.patreon.com/hardcoreliterature/posts/lost-lecture-of-73981594",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Twelfth Night",
+      "author": "William Shakespeare",
+      "group": "2022 · Nov 6 public archive",
+      "sort": 128,
+      "note": "Dated lecture/reading evidence: How to Read Twelfth Night (Pre-Play Preparation). https://www.patreon.com/hardcoreliterature/posts/how-to-read-pre-74303453",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Mystery of Edwin Drood",
+      "author": "Charles Dickens",
+      "group": "2022 · Nov 19 public archive",
+      "sort": 133,
+      "note": "Dated lecture/reading evidence: The Mystery of Edwin Drood by Charles Dickens - Lecture One. https://www.patreon.com/hardcoreliterature/posts/mystery-of-edwin-74852514",
+      "year": 2022,
+      "classification": "seasonal_dickens",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Winter's Tale",
+      "author": "William Shakespeare",
+      "group": "2022 · Dec 3 public archive",
+      "sort": 139,
+      "note": "Dated lecture/reading evidence: How to Read The Winter's Tale (Pre-Play Preparation). https://www.patreon.com/hardcoreliterature/posts/how-to-read-tale-75453096",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Tempest",
+      "author": "William Shakespeare",
+      "group": "2022 · Dec 18 public archive",
+      "sort": 145,
+      "note": "Dated lecture/reading evidence: How to Read The Tempest (Pre-Play Preparation). https://www.patreon.com/hardcoreliterature/posts/how-to-read-pre-76073289",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "group": "2022 · Dec 24 public archive",
+      "sort": 147,
+      "note": "Dated lecture/reading evidence: A Christmas Carol by Charles Dickens - Reflections Upon Rereading. https://www.patreon.com/hardcoreliterature/posts/christmas-carol-76318509",
+      "year": 2022,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "War and Peace",
+      "author": "Leo Tolstoy",
+      "group": "2023 · Jan 7 public archive",
+      "sort": 3,
+      "note": "Dated lecture/reading evidence: Tolstoy's War & Peace - Lecture One (Vol. I, Part I). https://www.patreon.com/hardcoreliterature/posts/tolstoys-war-one-76915783",
+      "year": 2023,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Comedy of Errors",
+      "author": "William Shakespeare",
+      "group": "2023 · Jan 15 · Shakespeare project",
+      "sort": 7,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/comedy-of-errors-77268940",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Taming of the Shrew",
+      "author": "William Shakespeare",
+      "group": "2023 · Jan 24 · Shakespeare project",
+      "sort": 10,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/taming-of-shrew-77670006",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Prometheus Bound",
+      "author": "Aeschylus",
+      "group": "2023 · Jan 28 public archive",
+      "sort": 11,
+      "note": "Dated lecture/reading evidence: Prometheus Bound by Aeschylus (Play of the Season Lecture). https://www.patreon.com/hardcoreliterature/posts/prometheus-bound-77858371",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Two Gentlemen of Verona",
+      "author": "William Shakespeare",
+      "group": "2023 · Feb 3 · Shakespeare project",
+      "sort": 14,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/two-gentlemen-of-78169669",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Titus Andronicus",
+      "author": "William Shakespeare",
+      "group": "2023 · Feb 12 · Shakespeare project",
+      "sort": 17,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/titus-andronicus-78579283",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Rape of Lucrece",
+      "author": "William Shakespeare",
+      "group": "2023 · Feb 23 · Shakespeare project",
+      "sort": 21,
+      "form": "poem",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/lucrece-project-79092273",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "How Much Land Does a Man Need?",
+      "author": "Leo Tolstoy",
+      "group": "2023 · Feb 25 public archive",
+      "sort": 22,
+      "note": "Dated lecture/reading evidence: Tolstoy Short Story Appreciation: 'How Much Land Does A Man Need?'. https://www.patreon.com/hardcoreliterature/posts/tolstoy-short-79196725",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Brothers Karamazov",
+      "author": "Fyodor Dostoevsky",
+      "group": "2023 · Mar 5 public archive",
+      "sort": 26,
+      "note": "Dated lecture/reading evidence: Translation Guide for Dostoyevsky's The Brothers Karamazov (Which One Should You Read?). https://www.patreon.com/hardcoreliterature/posts/translation-for-79589497",
+      "year": 2023,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Henry VI, Part 1",
+      "author": "William Shakespeare",
+      "group": "2023 · Mar 11 public archive",
+      "sort": 28,
+      "note": "Dated lecture/reading evidence: Henry VI: Parts One, Two & Three (Shakespeare Project Lecture). https://www.patreon.com/hardcoreliterature/posts/henry-vi-parts-79874361",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Henry VI, Part 2",
+      "author": "William Shakespeare",
+      "group": "2023 · Mar 11 public archive",
+      "sort": 28,
+      "note": "Dated lecture/reading evidence: Henry VI: Parts One, Two & Three (Shakespeare Project Lecture). https://www.patreon.com/hardcoreliterature/posts/henry-vi-parts-79874361",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Henry VI, Part 3",
+      "author": "William Shakespeare",
+      "group": "2023 · Mar 11 public archive",
+      "sort": 28,
+      "note": "Dated lecture/reading evidence: Henry VI: Parts One, Two & Three (Shakespeare Project Lecture). https://www.patreon.com/hardcoreliterature/posts/henry-vi-parts-79874361",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Hedda Gabler",
+      "author": "Henrik Ibsen",
+      "group": "2023 · Mar 15 public archive",
+      "sort": 29,
+      "note": "Dated lecture/reading evidence: How to Prepare for Ibsen’s Hedda Gabler. https://www.patreon.com/hardcoreliterature/posts/how-to-prepare-80060207",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "If—",
+      "author": "Rudyard Kipling",
+      "group": "2023 · Mar 22 public archive",
+      "sort": 31,
+      "note": "Dated lecture/reading evidence: Reflecting on Life, Literature & Reading the Great Books. https://www.patreon.com/hardcoreliterature/posts/reflecting-on-80389329",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Venus and Adonis",
+      "author": "William Shakespeare",
+      "group": "2023 · Mar 27 · Shakespeare project",
+      "sort": 33,
+      "form": "poem",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/venus-and-adonis-80609021",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Richard III",
+      "author": "William Shakespeare",
+      "group": "2023 · Apr 9 · Shakespeare project",
+      "sort": 38,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/richard-iii-81220674",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "King John",
+      "author": "William Shakespeare",
+      "group": "2023 · Apr 17 · Shakespeare project",
+      "sort": 42,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/king-john-81639503",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Richard II",
+      "author": "William Shakespeare",
+      "group": "2023 · May 3 · Shakespeare project",
+      "sort": 48,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/richard-ii-82450041",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Romeo and Juliet",
+      "author": "William Shakespeare",
+      "group": "2023 · May 12 · Shakespeare project",
+      "sort": 51,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/romeo-and-juliet-82890846",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Orlando",
+      "author": "Virginia Woolf",
+      "group": "2023 · May 14 public archive",
+      "sort": 52,
+      "note": "Dated lecture/reading evidence: How to Read Virginia Woolf's Orlando. https://www.patreon.com/hardcoreliterature/posts/how-to-read-82993114",
+      "year": 2023,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Lord of the Rings",
+      "author": "J. R. R. Tolkien",
+      "group": "2023 · May 29 public archive",
+      "sort": 57,
+      "note": "Dated lecture/reading evidence: How to Read J. R. R. Tolkien's The Lord of The Rings. https://www.patreon.com/hardcoreliterature/posts/how-to-read-j-r-83712960",
+      "year": 2023,
+      "classification": "main_novel_scope_limited",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents",
+      "forecast_normalized_title": "The Fellowship of the Ring",
+      "scope_note": "Creator heading/intro says Lord of Rings, but fan annual transcription specifies Fellowship; only three indexed lectures (ShadowPast,OneRingRuleAll,BreakingFellowship) and previews fit Fellowship. Later volumes not publicly verified; never claim complete trilogy taught."
+    },
+    {
+      "title": "The Moons of Jupiter",
+      "author": "Alice Munro",
+      "group": "2023 · Jun 2 public archive",
+      "sort": 59,
+      "note": "Dated lecture/reading evidence: The Moons of Jupiter - Alice Munro Lecture. https://www.patreon.com/hardcoreliterature/posts/moons-of-jupiter-83950069",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "A Midsummer Night's Dream",
+      "author": "William Shakespeare",
+      "group": "2023 · Jun 4 · Shakespeare project",
+      "sort": 60,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/midsummer-nights-84043611",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Runaway",
+      "author": "Alice Munro",
+      "group": "2023 · Jun 15 public archive",
+      "sort": 64,
+      "note": "Dated lecture/reading evidence: Alice Munro's 'Runaway' - Short Story Lecture. https://www.patreon.com/hardcoreliterature/posts/alice-munros-84558010",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Love's Labour's Lost",
+      "author": "William Shakespeare",
+      "group": "2023 · Jun 17 · Shakespeare project",
+      "sort": 65,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/loves-labours-84708171",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Bear Came Over the Mountain",
+      "author": "Alice Munro",
+      "group": "2023 · Jun 28 public archive",
+      "sort": 69,
+      "note": "Dated lecture/reading evidence: The Bear Came Over the Mountain - Alice Munro Lecture. https://www.patreon.com/hardcoreliterature/posts/bear-came-over-85258030",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Count of Monte Cristo",
+      "author": "Alexandre Dumas",
+      "group": "2023 · Jul 2 public archive",
+      "sort": 72,
+      "note": "Dated lecture/reading evidence: How to Read The Count of Monte Cristo by Alexandre Dumas (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-of-85462572",
+      "year": 2023,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Henry IV, Part 1",
+      "author": "William Shakespeare",
+      "group": "2023 · Jul 8 · Shakespeare project",
+      "sort": 74,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/henry-iv-part-85729535",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Importance of Being Earnest",
+      "author": "Oscar Wilde",
+      "group": "2023 · Jul 17 public archive",
+      "sort": 78,
+      "note": "Dated lecture/reading evidence: How to Prepare for Oscar Wilde's The Importance of Being Earnest (Play of the Season). https://www.patreon.com/hardcoreliterature/posts/how-to-prepare-86172036",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Merchant of Venice",
+      "author": "William Shakespeare",
+      "group": "2023 · Jul 20 · Shakespeare project",
+      "sort": 79,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/merchant-of-86377368",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Merry Wives of Windsor",
+      "author": "William Shakespeare",
+      "group": "2023 · Aug 9 · Shakespeare project",
+      "sort": 87,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/merry-wives-of-87373415",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Henry IV, Part 2",
+      "author": "William Shakespeare",
+      "group": "2023 · Aug 20 · Shakespeare project",
+      "sort": 91,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/henry-iv-part-87928501",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Paradise Lost",
+      "author": "John Milton",
+      "group": "2023 · Aug 31 public archive",
+      "sort": 95,
+      "note": "Dated lecture/reading evidence: How to Read Paradise Lost by John Milton (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-lost-88477825",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Much Ado About Nothing",
+      "author": "William Shakespeare",
+      "group": "2023 · Sep 3 · Shakespeare project",
+      "sort": 97,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/much-ado-about-88689753",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Invisible Man",
+      "author": "Ralph Ellison",
+      "group": "2023 · Sep 10 public archive",
+      "sort": 99,
+      "note": "Dated lecture/reading evidence: How to Read Invisible Man by Ralph Ellison (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-man-88971953",
+      "year": 2023,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Henry V",
+      "author": "William Shakespeare",
+      "group": "2023 · Sep 17 · Shakespeare project",
+      "sort": 101,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/henry-v-project-89410319",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "To Autumn",
+      "author": "John Keats",
+      "group": "2023 · Sep 24 public archive",
+      "sort": 103,
+      "note": "Dated lecture/reading evidence: Poetry Appreciation - 'To Autumn’ by John Keats. https://www.patreon.com/hardcoreliterature/posts/poetry-to-autumn-89769429",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "group": "2023 · Sep 30 public archive",
+      "sort": 105,
+      "note": "Dated lecture/reading evidence: How to Read Charlotte Brontë's Jane Eyre. https://www.patreon.com/hardcoreliterature/posts/how-to-read-jane-90093594",
+      "year": 2023,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "As You Like It",
+      "author": "William Shakespeare",
+      "group": "2023 · Oct 7 · Shakespeare project",
+      "sort": 108,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/as-you-like-it-90533165",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Julius Caesar",
+      "author": "William Shakespeare",
+      "group": "2023 · Oct 22 · Shakespeare project",
+      "sort": 112,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/julius-caesar-91458409",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Gravity's Rainbow",
+      "author": "Thomas Pynchon",
+      "group": "2023 · Nov 13 public archive",
+      "sort": 119,
+      "note": "Dated lecture/reading evidence: How to Read Thomas Pynchon's Gravity's Rainbow (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-92742504",
+      "year": 2023,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Hamlet",
+      "author": "William Shakespeare",
+      "group": "2023 · Nov 16 · Shakespeare project",
+      "sort": 120,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/tragedy-of-93000207",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "A Tale of Two Cities",
+      "author": "Charles Dickens",
+      "group": "2023 · Dec 3 public archive",
+      "sort": 127,
+      "note": "Dated lecture/reading evidence: A Tale of Two Cities Lecture: Recalled to Life (Vol. I, Ch. I-VI). https://www.patreon.com/hardcoreliterature/posts/tale-of-two-to-i-94003616",
+      "year": 2023,
+      "classification": "seasonal_dickens",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Twelfth Night",
+      "author": "William Shakespeare",
+      "group": "2023 · Dec 10 · Shakespeare project",
+      "sort": 129,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/twelfth-night-94415920",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Faust",
+      "author": "Johann Wolfgang von Goethe",
+      "group": "2023 · Dec 28 public archive",
+      "sort": 134,
+      "note": "Dated lecture/reading evidence: Goethe's Faust Lecture (Play of the Season). https://www.patreon.com/hardcoreliterature/posts/goethes-faust-of-95428794",
+      "year": 2023,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "East of Eden",
+      "author": "John Steinbeck",
+      "group": "2024 · Jan 6 public archive",
+      "sort": 2,
+      "note": "Dated lecture/reading evidence: How to Read John Steinbeck's East of Eden (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-john-95971344",
+      "year": 2024,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Song of Myself",
+      "author": "Walt Whitman",
+      "group": "2024 · Jan 13 public archive",
+      "sort": 4,
+      "note": "Dated lecture/reading evidence: How to Read the Poetry of Walt Whitman ('Song of Myself' Appreciation). https://www.patreon.com/hardcoreliterature/posts/how-to-read-of-96409459",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Troilus and Cressida",
+      "author": "William Shakespeare",
+      "group": "2024 · Jan 18 · Shakespeare project",
+      "sort": 5,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/troilus-and-96738888",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Measure for Measure",
+      "author": "William Shakespeare",
+      "group": "2024 · Feb 15 · Shakespeare project",
+      "sort": 13,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/measure-for-98462542",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Master and Margarita",
+      "author": "Mikhail Bulgakov",
+      "group": "2024 · Feb 25 public archive",
+      "sort": 16,
+      "note": "Dated lecture/reading evidence: How to Read Bulgakov's 'The Master and Margarita' (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-and-99123368",
+      "year": 2024,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Othello",
+      "author": "William Shakespeare",
+      "group": "2024 · Mar 3 · Shakespeare project",
+      "sort": 18,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/tragedy-of-99585853",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "group": "2024 · Mar 16 public archive",
+      "sort": 22,
+      "note": "Dated lecture/reading evidence: Machiavelli's The Prince - Foundational Thinkers Lecture. https://www.patreon.com/hardcoreliterature/posts/machiavellis-100411619",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "King Lear",
+      "author": "William Shakespeare",
+      "group": "2024 · Apr 4 · Shakespeare project",
+      "sort": 27,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/tragedy-of-king-101645937",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "group": "2024 · Apr 14 public archive",
+      "sort": 30,
+      "note": "Dated lecture/reading evidence: How to Read Jane Austen's Pride and Prejudice (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-jane-102273602",
+      "year": 2024,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Tartuffe",
+      "author": "Molière",
+      "group": "2024 · Apr 21 public archive",
+      "sort": 32,
+      "note": "Dated lecture/reading evidence: Lecture on Molière's Tartuffe (Theatre Appreciation). https://www.patreon.com/hardcoreliterature/posts/lecture-on-102701280",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Macbeth",
+      "author": "William Shakespeare",
+      "group": "2024 · May 2 · Shakespeare project",
+      "sort": 35,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/tragedy-of-103479107",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Misanthrope",
+      "author": "Molière",
+      "group": "2024 · May 5 public archive",
+      "sort": 36,
+      "note": "Dated lecture/reading evidence: Lecture on Molière's The Misanthrope (Theatre Appreciation). https://www.patreon.com/hardcoreliterature/posts/lecture-on-103609436",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Tale of Genji",
+      "author": "Murasaki Shikibu",
+      "group": "2024 · May 19 public archive",
+      "sort": 40,
+      "note": "Dated lecture/reading evidence: How to Read The Tale of Genji by Lady Murasaki (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-tale-104522581",
+      "year": 2024,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The School for Wives",
+      "author": "Molière",
+      "group": "2024 · May 31 public archive",
+      "sort": 43,
+      "note": "Dated lecture/reading evidence: The School for Wives & The Learned Ladies (Molière Lecture). https://www.patreon.com/hardcoreliterature/posts/school-for-wives-105172743",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Learned Ladies",
+      "author": "Molière",
+      "group": "2024 · May 31 public archive",
+      "sort": 43,
+      "note": "Dated lecture/reading evidence: The School for Wives & The Learned Ladies (Molière Lecture). https://www.patreon.com/hardcoreliterature/posts/school-for-wives-105172743",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Antony and Cleopatra",
+      "author": "William Shakespeare",
+      "group": "2024 · Jun 8 · Shakespeare project",
+      "sort": 46,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/tragedy-of-and-105826010",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Essays",
+      "author": "Michel de Montaigne",
+      "group": "2024 · Jun 23 public archive",
+      "sort": 49,
+      "note": "Dated lecture/reading evidence: The Essays of Montaigne - Foundational Thinkers Lecture. https://www.patreon.com/hardcoreliterature/posts/essays-of-106608776",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "All's Well That Ends Well",
+      "author": "William Shakespeare",
+      "group": "2024 · Jul 5 · Shakespeare project",
+      "sort": 53,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/alls-well-that-107446957",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Infinite Jest",
+      "author": "David Foster Wallace",
+      "group": "2024 · Jul 7 public archive",
+      "sort": 54,
+      "note": "Dated lecture/reading evidence: How to Read Infinite Jest by David Foster Wallace (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-jest-107604743",
+      "year": 2024,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Metamorphosis",
+      "author": "Franz Kafka",
+      "group": "2024 · Jul 28 public archive",
+      "sort": 60,
+      "note": "Dated lecture/reading evidence: Lecture on Franz Kafka's 'The Metamorphosis' (Short Story Appreciation). https://www.patreon.com/hardcoreliterature/posts/lecture-on-franz-108914286",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Timon of Athens",
+      "author": "William Shakespeare",
+      "group": "2024 · Aug 9 · Shakespeare project",
+      "sort": 63,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/timon-of-athens-109700889",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "A Hunger Artist",
+      "author": "Franz Kafka",
+      "group": "2024 · Aug 11 public archive",
+      "sort": 64,
+      "note": "Dated lecture/reading evidence: Lecture on Franz Kafka's 'A Hunger Artist' (Short Story Appreciation). https://www.patreon.com/hardcoreliterature/posts/lecture-on-franz-109831437",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "In the Penal Colony",
+      "author": "Franz Kafka",
+      "group": "2024 · Aug 25 public archive",
+      "sort": 68,
+      "note": "Dated lecture/reading evidence: Lecture on Franz Kafka's 'In the Penal Colony' (Short Story Appreciation). https://www.patreon.com/hardcoreliterature/posts/lecture-on-franz-110743451",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Thus Spoke Zarathustra",
+      "author": "Friedrich Nietzsche",
+      "group": "2024 · Aug 31 public archive",
+      "sort": 69,
+      "note": "Dated lecture/reading evidence: Nietzsche's Thus Spoke Zarathustra - Foundational Thinkers Lecture. https://www.patreon.com/hardcoreliterature/posts/nietzsches-thus-111008914",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Song of Solomon",
+      "author": "Toni Morrison",
+      "group": "2024 · Sep 8 public archive",
+      "sort": 72,
+      "note": "Dated lecture/reading evidence: How to Read Song of Solomon by Toni Morrison (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-song-111591206",
+      "year": 2024,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Pericles",
+      "author": "William Shakespeare",
+      "group": "2024 · Sep 14 · Shakespeare project",
+      "sort": 73,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/pericles-prince-111992040",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Inferno",
+      "author": "Dante Alighieri",
+      "group": "2024 · Sep 15 public archive",
+      "sort": 74,
+      "note": "Dated lecture/reading evidence: How to Read Dante's Inferno (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-112092606",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Coriolanus",
+      "author": "William Shakespeare",
+      "group": "2024 · Oct 19 · Shakespeare project",
+      "sort": 82,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/tragedy-of-114188375",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Far from the Madding Crowd",
+      "author": "Thomas Hardy",
+      "group": "2024 · Nov 3 public archive",
+      "sort": 87,
+      "note": "Dated lecture/reading evidence: How to Read Far from the Madding Crowd by Thomas Hardy (Introductory Lecture). https://www.patreon.com/hardcoreliterature/posts/how-to-read-far-115266021",
+      "year": 2024,
+      "classification": "main_novel",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Sonnets",
+      "author": "William Shakespeare",
+      "group": "2024 · Nov 15 · Shakespeare project",
+      "sort": 90,
+      "form": "poem",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/shakespeares-115922994",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "David Copperfield",
+      "author": "Charles Dickens",
+      "group": "2024 · Dec 8 public archive",
+      "sort": 95,
+      "note": "Dated lecture/reading evidence: David Copperfield Lecture: The Hero of My Own Life (Vol. I, Ch. I-XIX). https://www.patreon.com/hardcoreliterature/posts/david-lecture-of-117499618",
+      "year": 2024,
+      "classification": "seasonal_dickens",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "Cymbeline",
+      "author": "William Shakespeare",
+      "group": "2024 · Dec 20 · Shakespeare project",
+      "sort": 97,
+      "form": "play",
+      "note": "https://www.patreon.com/hardcoreliterature/posts/cymbeline-117887175",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    },
+    {
+      "title": "The Interpretation of Dreams",
+      "author": "Sigmund Freud",
+      "group": "2024 · Dec 22 public archive",
+      "sort": 98,
+      "note": "Dated lecture/reading evidence: Sigmund Freud's The Interpretation of Dreams - Foundational Thinkers Lecture. https://www.patreon.com/hardcoreliterature/posts/sigmund-freuds-118462067",
+      "year": 2024,
+      "classification": "parallel_or_supporting",
+      "provenance": "Existing project reviewed public archive, saved 2026-09-13; reclassified for forecast; not member-only lecture contents"
+    }
+  ],
+  "excluded_or_inaccessible": [
+    {
+      "url": "https://www.youtube.com/watch?v=zP4M4Mnv5aA",
+      "note": "YouTube search metadata only: Turn of Screw introductory video dated2021-10-02; supports serialside programme but not counted separately."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=QMErl8l6mnw",
+      "note": "YouTube search metadata only: Wuthering intro dated2022-01-03; not separately counted."
+    }
+  ]
+}

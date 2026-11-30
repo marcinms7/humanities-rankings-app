@@ -1,0 +1,276 @@
+{
+  "as_of": "2026-11-20",
+  "revision": 2,
+  "supersedes_for_shortlist": "forecast.json (19-title first pass preserved)",
+  "event_definition": "Substantive assigned discussion/course in2027; main or supporting, excluding passing recommendations and existing-back-catalogue access.",
+  "method": "Structured judgement informed by observed history and direct intentions. Not fitted regression, calibrated output, or statistical confidence intervals. Rounded to5points. Ranges are judgemental sensitivity bands.",
+  "ties": "Equal rounded percentages are effectively tied; ordering within them expresses weak qualitative preference.",
+  "new_source_consultations": "Reopened existing primary recommendation pages and checked current public course index. No new distinct source URLs added. No located index entry does not prove never covered.",
+  "candidates": [
+    {
+      "position": 1,
+      "title": "The Guermantes Way",
+      "author": "Marcel Proust",
+      "probability_percent": 55,
+      "low_percent": 35,
+      "high_percent": 70,
+      "role": "Main continuation",
+      "evidence_and_limit": "Explicit conditional long-term completion plan after2026I-II; no2027 promise",
+      "source_ids": "ind_2026_schedule_transcript"
+    },
+    {
+      "position": 2,
+      "title": "Sodom and Gomorrah / Cities of the Plain",
+      "author": "Marcel Proust",
+      "probability_percent": 40,
+      "low_percent": 20,
+      "high_percent": 60,
+      "role": "Possible paired continuation",
+      "evidence_and_limit": "Could pair withGuermantes; strongly correlated, pace uncertain",
+      "source_ids": "ind_2026_schedule_transcript"
+    },
+    {
+      "position": 3,
+      "title": "Musashi",
+      "author": "Eiji Yoshikawa",
+      "probability_percent": 35,
+      "low_percent": 20,
+      "high_percent": 50,
+      "role": "Main epic",
+      "evidence_and_limit": "Repeated direct favorite and2020programme intention; weak timing",
+      "source_ids": "pref-30books-2019,pref-japanese-2020,pref-podcast-plan-2020"
+    },
+    {
+      "position": 4,
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "probability_percent": 30,
+      "low_percent": 15,
+      "high_percent": 45,
+      "role": "Main genre fiction",
+      "evidence_and_limit": "Direct2019personal choice plus2026genre enthusiasm; many rivals",
+      "source_ids": "pref-30books-2019,ind_2026_schedule_transcript"
+    },
+    {
+      "position": 5,
+      "title": "The Aeneid",
+      "author": "Virgil",
+      "probability_percent": 30,
+      "low_percent": 15,
+      "high_percent": 45,
+      "role": "Parallel epic",
+      "evidence_and_limit": "Namedself-studycanon; plausible follow-on toGreek/Romanreading, inferredsequence",
+      "source_ids": "pref-reading-list,ind_sitemap"
+    },
+    {
+      "position": 6,
+      "title": "Nicomachean Ethics",
+      "author": "Aristotle",
+      "probability_percent": 30,
+      "low_percent": 15,
+      "high_percent": 45,
+      "role": "Foundational thought",
+      "evidence_and_limit": "Explicitpersonal touchstone; alreadypublicpodcast2020, no newcoursepromise",
+      "source_ids": "pref-reading-list,pref-podcast-plan-2020"
+    },
+    {
+      "position": 7,
+      "title": "Heart of Darkness",
+      "author": "Joseph Conrad",
+      "probability_percent": 25,
+      "low_percent": 10,
+      "high_percent": 40,
+      "role": "Main or standalone",
+      "evidence_and_limit": "Personal favorite, thesis, renewed2026affinity; old fatigue counternote",
+      "source_ids": "pref-30books-2019,pref-childrens-2026,ROOT-011"
+    },
+    {
+      "position": 8,
+      "title": "To the Lighthouse",
+      "author": "Virginia Woolf",
+      "probability_percent": 25,
+      "low_percent": 10,
+      "high_percent": 40,
+      "role": "Main modernist",
+      "evidence_and_limit": "Author affinity, modernist pattern; weak title evidence, many rivalWoolfworks",
+      "source_ids": "pref-oxford-self-study-2019,pref-december-tbr-2019"
+    },
+    {
+      "position": 9,
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "probability_percent": 25,
+      "low_percent": 10,
+      "high_percent": 40,
+      "role": "Children's classic",
+      "evidence_and_limit": "Recentpositive named reading; no dominance over eight namedalternatives",
+      "source_ids": "pref-childrens-2026,pref-2026-schedule-audio"
+    },
+    {
+      "position": 10,
+      "title": "Man and His Symbols",
+      "author": "Carl Jung",
+      "probability_percent": 25,
+      "low_percent": 10,
+      "high_percent": 40,
+      "role": "Foundational thought",
+      "evidence_and_limit": "Affinity andoldplan; alreadypublicpodcast2020, no newcoursepromise",
+      "source_ids": "pref-podcast-plan-2020,pref-love-2020"
+    },
+    {
+      "position": 11,
+      "title": "The Stand",
+      "author": "Stephen King",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Main/horror epic",
+      "evidence_and_limit": "Direct favorite, horror/genre fit; oldsignal and longbook",
+      "source_ids": "pref-30books-2019"
+    },
+    {
+      "position": 12,
+      "title": "Underworld",
+      "author": "Don DeLillo",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Main postmodernist",
+      "evidence_and_limit": "Explicit2020plan; no recent commitment, competes for workload",
+      "source_ids": "pref-podcast-plan-2020"
+    },
+    {
+      "position": 13,
+      "title": "Catch-22",
+      "author": "Joseph Heller",
+      "probability_percent": 20,
+      "role": "Main novel",
+      "evidence_and_limit": "Explicitly included in his 2020 desired podcast programme; no recent annual scheduling commitment.",
+      "source_ids": "pref-podcast-plan-2020"
+    },
+    {
+      "position": 14,
+      "title": "Never Let Me Go",
+      "author": "Kazuo Ishiguro",
+      "probability_percent": 20,
+      "role": "Main novel",
+      "evidence_and_limit": "Specifically called a favourite novel in his 2019 Oxford self-study article; speculative-fiction fit, no future commitment.",
+      "source_ids": "pref-oxford-self-study-2019"
+    },
+    {
+      "position": 15,
+      "title": "Demons / The Devils",
+      "author": "Fyodor Dostoevsky",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Main Russian novel",
+      "evidence_and_limit": "Remaining major gap; Idiot just2026, no annualDostoevsky rule",
+      "source_ids": "ind_current_contents,EARLY-02"
+    },
+    {
+      "position": 16,
+      "title": "The Two Towers",
+      "author": "J. R. R. Tolkien",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Possible continuation",
+      "evidence_and_limit": "Fellowship-focused2023lectures; fullscope unverified, no future promise",
+      "source_ids": "EARLY-02,EARLY-11"
+    },
+    {
+      "position": 17,
+      "title": "Winnie-the-Pooh",
+      "author": "A. A. Milne",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Children's classic",
+      "evidence_and_limit": "Recentdirectmentions; competing single-slotcandidate",
+      "source_ids": "pref-childrens-2026"
+    },
+    {
+      "position": 18,
+      "title": "The Hobbit",
+      "author": "J. R. R. Tolkien",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Children's classic",
+      "evidence_and_limit": "Recentdirectmentions; competing single-slotcandidate",
+      "source_ids": "pref-childrens-2026"
+    },
+    {
+      "position": 19,
+      "title": "Purgatorio",
+      "author": "Dante",
+      "probability_percent": 20,
+      "low_percent": 10,
+      "high_percent": 35,
+      "role": "Parallel continuation",
+      "evidence_and_limit": "AfterInferno2024; no explicit2027promise",
+      "source_ids": "ind_current_contents,pref-reading-list"
+    },
+    {
+      "position": 20,
+      "title": "Our Mutual Friend",
+      "author": "Charles Dickens",
+      "probability_percent": 20,
+      "low_percent": 5,
+      "high_percent": 35,
+      "role": "Seasonal title, fragile conditionalguess",
+      "evidence_and_limit": "2026secret title unavailable; may already occupy2026slot",
+      "source_ids": "ind_2026_schedule_transcript,ind_2026_dickens_reveal"
+    },
+    {
+      "position": 21,
+      "title": "The Magic Mountain",
+      "author": "Thomas Mann",
+      "probability_percent": 15,
+      "low_percent": 5,
+      "high_percent": 30,
+      "role": "Main challenge",
+      "evidence_and_limit": "Fits intellectual-European challenge; no strong work-specific scheduling signal",
+      "source_ids": "EARLY-02"
+    },
+    {
+      "position": 22,
+      "title": "The Grapes of Wrath",
+      "author": "John Steinbeck",
+      "probability_percent": 15,
+      "role": "Main novel",
+      "evidence_and_limit": "Personally recommended major read in 2017; potential return to Steinbeck after East of Eden, no timing signal.",
+      "source_ids": "pref-big-books-2017"
+    },
+    {
+      "position": 23,
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "probability_percent": 15,
+      "role": "Foundational thought",
+      "evidence_and_limit": "Included in personal 2019 restricted-library selection; competes with many philosophical works.",
+      "source_ids": "pref-30books-2019"
+    },
+    {
+      "position": 24,
+      "title": "Snow Country",
+      "author": "Yasunari Kawabata",
+      "probability_percent": 15,
+      "role": "Main or standalone novel",
+      "evidence_and_limit": "Explicit 2020 Japanese-literature recommendation; no recent scheduling signal.",
+      "source_ids": "pref-japanese-2020"
+    },
+    {
+      "position": 25,
+      "title": "Charlotte's Web",
+      "author": "E. B. White",
+      "probability_percent": 15,
+      "role": "Children's classic",
+      "evidence_and_limit": "Named among outstanding children's books in August 2026; competes for likely single children's slot.",
+      "source_ids": "pref-childrens-2026"
+    }
+  ],
+  "dependence": "Proustvolumes correlated; children compete; longnovels compete for limitedslots. Marginals do not sum100.",
+  "validation": "No genuine out-of-sample backtest or accuracy claim possible with retrieved evidence; outcome pending."
+}

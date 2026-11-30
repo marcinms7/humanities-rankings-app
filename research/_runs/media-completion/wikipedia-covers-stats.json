@@ -1,1 +1,21 @@
-{"processed": 11, "covered": 0, "provider_errors": 1, "retry_after": 1790636271.248647, "states": {"pending": 2180, "retryable": 3, "unresolved": 36}, "next_retry": 1790633389.59876}
+{
+  "processed": 8,
+  "covered": 0,
+  "provider_errors": 1,
+  "image_deferred": 0,
+  "queued": 20,
+  "cached_waiting": 2,
+  "cached_next_retry": 1791758267.63268,
+  "provider_outage": true,
+  "retry_after": 1791758474.222446,
+  "reason": "HTTP 429",
+  "outage_type": "unavailable",
+  "http_status": 429,
+  "states": {
+    "unresolved": 392,
+    "pending": 1298,
+    "provider_wait": 24
+  },
+  "next_retry": 1791216613.606143,
+  "elapsed_seconds": 9.03
+}

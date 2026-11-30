@@ -1,0 +1,90 @@
+{
+  "main_novel_courses_by_year": {
+    "2021": 6,
+    "2022": 5,
+    "2023": 8,
+    "2024": 7,
+    "2025": 7,
+    "2026": 6
+  },
+  "total_reconstructed_main_courses": 39,
+  "classification_limit": "Provisional sustained main novel courses, counting paired or series courses once; excludes seasonal Dickens and parallel projects, including Middlemarch/Clarissa. Not a verbatim transcription of paid syllabuses.",
+  "russian_main_novel_years": [
+    2021,
+    2023,
+    2024,
+    2026
+  ],
+  "dostoevsky_main_novel_years": [
+    2021,
+    2023,
+    2026
+  ],
+  "austen_main_novel_years": [
+    2021,
+    2024,
+    2025
+  ],
+  "seasonal_dickens_years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "main_novel_titles_by_year": {
+    "2021": [
+      "Anna Karenina",
+      "Crime and Punishment",
+      "Persuasion",
+      "Siddhartha",
+      "Don Quixote",
+      "Les Misérables"
+    ],
+    "2022": [
+      "Wuthering Heights",
+      "Moby-Dick",
+      "Blood Meridian",
+      "Ulysses",
+      "Dracula"
+    ],
+    "2023": [
+      "War and Peace",
+      "The Brothers Karamazov",
+      "Orlando",
+      "The Fellowship of the Ring (Lord of the Rings project; scope caveat)",
+      "The Count of Monte Cristo",
+      "Invisible Man",
+      "Jane Eyre",
+      "Gravity's Rainbow"
+    ],
+    "2024": [
+      "East of Eden",
+      "The Master and Margarita",
+      "Pride and Prejudice",
+      "The Tale of Genji",
+      "Infinite Jest",
+      "Song of Solomon",
+      "Far from the Madding Crowd"
+    ],
+    "2025": [
+      "One Hundred Years of Solitude",
+      "Madame Bovary",
+      "The Sound and the Fury",
+      "Brave New World / Nineteen Eighty-Four (paired course)",
+      "The Three Musketeers",
+      "Rebecca",
+      "Emma"
+    ],
+    "2026": [
+      "Lonesome Dove",
+      "The Idiot",
+      "Neapolitan Quartet (one course)",
+      "Swann's Way / Within a Budding Grove (paired course)",
+      "The Picture of Dorian Gray",
+      "The Left Hand of Darkness"
+    ]
+  },
+  "interpretation": "Descriptive frequencies only; nonstationary editor choices, not independent random trials. No fitted model or validation accuracy."
+}

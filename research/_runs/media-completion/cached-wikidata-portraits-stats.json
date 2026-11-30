@@ -1,0 +1,20 @@
+{
+  "processed": 1,
+  "covered": 0,
+  "provider_errors": 1,
+  "image_deferred": 0,
+  "queued": 1,
+  "provider_outage": true,
+  "retry_after": 1791758489.2587478,
+  "reason": "HTTP 429",
+  "outage_type": "unavailable",
+  "http_status": 429,
+  "cached_waiting": 3,
+  "cached_next_retry": 1791758267.63268,
+  "states": {
+    "unresolved": 106,
+    "provider_wait": 4
+  },
+  "next_retry": 1791758267.63268,
+  "elapsed_seconds": 0.21
+}
