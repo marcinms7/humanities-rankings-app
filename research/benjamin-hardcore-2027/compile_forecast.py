@@ -106,4 +106,3 @@ model = {
 }
 (BASE / "forecast.json").write_text(json.dumps(model,indent=2,ensure_ascii=False)+"\n")
 print(json.dumps({"audit":audit,"main_course_counts":stats["main_novel_courses_by_year"]},ensure_ascii=False,indent=2))
-
